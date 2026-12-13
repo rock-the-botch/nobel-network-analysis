@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ノーベル賞は師から弟子へ受け継がれるか</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>ノーベル賞は師から弟子へ受け継がれるか</h1>
+    <p class="lead">物理学・化学・生理学・医学・経済学の受賞者と、その師弟関係のネットワーク</p>
+  </header>
+
+  <div class="stats" id="stats"></div>
+
+  <section id="lineage">
+    <h2>1. 受賞者の師弟系譜</h2>
+    <p class="lead">点は人物、線は師弟関係です。上が古く、下が新しい受賞です。点をクリックすると、その人の師と弟子をたどれます。</p>
+
+    <div class="controls">
+      <div class="group" role="group" aria-label="注目する系譜">
+        <span class="group-label">注目</span>
+        <button class="chip" data-story="chain" aria-pressed="false">8代続く受賞者の系譜</button>
+        <button class="chip" data-story="uncrowned" aria-pressed="false">受賞しなかった名伯楽</button>
+        <button class="chip" data-story="japan" aria-pressed="false">日本の受賞者</button>
+      </div>
+      <div class="group" role="group" aria-label="分野">
+        <span class="group-label">分野</span>
+        <button class="chip" data-field="" aria-pressed="true">すべて</button>
+        <button class="chip" data-field="物理学" aria-pressed="false">物理学</button>
+        <button class="chip" data-field="化学" aria-pressed="false">化学</button>
+        <button class="chip" data-field="生理学・医学" aria-pressed="false">生理学・医学</button>
+        <button class="chip" data-field="経済学" aria-pressed="false">経済学</button>
+      </div>
+      <div class="search-box">
+        <input type="search" id="person-search" placeholder="人物を探す" aria-label="人物を探す"
+          role="combobox" aria-expanded="false" aria-controls="search-suggest" aria-autocomplete="list" autocomplete="off">
+        <ul id="search-suggest" role="listbox" hidden></ul>
+      </div>
+    </div>
+
+    <div class="network-layout">
+      <div class="card" id="network"></div>
+      <aside class="card panel" id="panel" aria-live="polite"></aside>
+    </div>
+    <div class="legend" id="network-legend"></div>
+    <details>
+      <summary>表で見る：受賞者の弟子が3人以上いる先生</summary>
+      <div id="teacher-table"></div>
+    </details>
+  </section>
+
+  <section id="geography">
+    <h2>2. 受賞者のいる場所の移り変わり</h2>
+    <p class="lead">受賞時の所属機関を、直近20年分だけ地図に表示します。再生すると、科学の中心がヨーロッパからアメリカへ移っていく様子が見えます。</p>
+    <div class="card">
+      <div id="map" role="img" aria-label="受賞時の所属機関の地図"></div>
+      <div class="map-controls">
+        <button class="chip" id="play" aria-pressed="false">▶ 再生</button>
+        <input type="range" id="year-slider" min="1901" max="2026" value="1920" aria-label="年">
+        <span class="year" id="year-label">1920</span>
+      </div>
+      <p class="map-readout" id="map-readout"></p>
+      <div id="share-chart"></div>
+    </div>
+    <details>
+      <summary>表で見る：受賞時の所属機関の国（10年ごとの割合）</summary>
+      <div id="share-table"></div>
+    </details>
+  </section>
+
+  <footer>
+    <p>データ：<a href="https://www.nobelprize.org/about/developer-zone-2/">Nobel Prize API</a>（CC0）、<a href="https://www.wikidata.org/">Wikidata</a>（CC0）。師弟関係は Wikidata の「博士課程の指導教員／学生」「師事した人／弟子」の記載に従っています。記載の抜けや誤りを含む可能性があります。</p>
+    <p>地図：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors</p>
+  </footer>
+</main>
+
+<div class="tooltip" id="tooltip" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="js/common.js"></script>
+<script src="js/network.js"></script>
+<script src="js/map.js"></script>
+</body>
+</html>

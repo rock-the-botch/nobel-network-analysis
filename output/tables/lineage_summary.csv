@@ -1,0 +1,10 @@
+metric,value,description
+laureates,415,対象の受賞者（物理・化学・医学・経済）
+laureates_with_laureate_teacher,214,師も受賞者である受賞者
+share_with_laureate_teacher,0.516,その割合
+largest_lineage_people,478,最大の系譜の人数（橋渡し役を含む）
+largest_lineage_laureates,270,最大の系譜に入る受賞者
+share_in_largest_lineage,0.651,その割合
+laureate_pairs,237,受賞者どうしの師弟の組数
+same_year_pairs,42,師と弟子が同じ年に受賞した組数
+median_award_gap_years,15.0,弟子の受賞は師の何年後か（中央値）

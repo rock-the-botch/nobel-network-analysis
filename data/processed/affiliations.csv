@@ -1,0 +1,857 @@
+qid,award_year,category,name,aff_city,aff_country,aff_lat,aff_lon
+Q157245,2001,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q103854,1975,Physics,Niels Bohr Institute,Copenhagen,Denmark,55.678127,12.572532
+Q233205,2004,Chemistry,Technion - Israel Institute of Technology,Haifa,Israel,32.794421,34.99034
+Q190626,1982,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q28189,1979,Physics,International Centre for Theoretical Physics,Trieste,Italy,45.649433,13.776623
+Q28189,1979,Physics,Imperial College,London,United Kingdom,51.510235,-0.120852
+Q320578,2019,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q7426,2009,Chemistry,Weizmann Institute of Science,Rehovot,Israel,31.892773,34.811272
+Q106454,2011,Physics,Johns Hopkins University,"Baltimore, MD",USA,39.291586,-76.625305
+Q106454,2011,Physics,Space Telescope Science Institute,"Baltimore, MD",USA,39.291586,-76.625305
+Q5327,1939,Chemistry,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biochemie,Berlin-Dahlem,Germany,52.453739,13.29313
+Q5327,1939,Chemistry,Berlin University,Berlin,Germany,52.522265,13.406852
+Q57078,1905,Chemistry,Munich University,Munich,Germany,48.134703,11.581995
+Q77142,1928,Chemistry,Goettingen University,Göttingen,Germany,51.539385,9.913113
+Q106624,1999,Chemistry,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q105949,2010,Chemistry,Hokkaido University,Sapporo,Japan,43.062096,141.354376
+Q4701206,2019,Chemistry,Asahi Kasei Corporation,Tokyo,Japan,35.680183,139.769373
+Q4701206,2019,Chemistry,Meijo University,Nagoya,Japan,35.180679,136.918749
+Q364997,2022,Physics,Institut d’Optique Graduate School – Université Paris-Saclay,Paris,France,48.860093,2.355954
+Q364997,2022,Physics,École Polytechnique,Palaiseau,France,48.714509,2.245748
+Q106751,2000,Chemistry,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q193650,1963,Physiology or Medicine,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q110942,2000,Chemistry,University of Pennsylvania,"Philadelphia, PA",USA,39.957132,-75.174342
+Q127234,1907,Physics,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q233943,1974,Physiology or Medicine,Université Catholique de Louvain,Louvain,Belgium,50.883029,4.713949
+Q937,1921,Physics,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik,Berlin,Germany,52.522265,13.406852
+Q153219,2007,Physics,Universit&eacute; Paris-Sud,Orsay,France,48.698056,2.1875
+Q153219,2007,Physics,Unit&eacute; Mixte de Physique CNRS/THALES,Orsay,France,48.698056,2.1875
+Q180468,1937,Physiology or Medicine,Szeged University,Szeged,Hungary,46.25293,20.141511
+Q57128,1910,Physiology or Medicine,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q83552,1964,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q1547368,2023,Chemistry,Nanocrystals Technology Inc.,"New York, NY",USA,40.715758,-74.0113
+Q188128,2003,Physics,Argonne National Laboratory,"Argonne, IL",USA,,
+Q185777,1912,Physiology or Medicine,Rockefeller Institute for Medical Research,"New York, NY",USA,40.715758,-74.0113
+Q271703,1969,Physiology or Medicine,Carnegie Institution of Washington,"Long Island, New York, NY",USA,40.789442,-73.135753
+Q296423,1994,Physiology or Medicine,University of Texas Southwestern Medical Center at Dallas,"Dallas, TX",USA,32.779831,-96.801627
+Q71023,1966,Physics,École Normale Supérieure,Paris,France,48.860093,2.355954
+Q123014,1913,Chemistry,University of Zurich,Zurich,Switzerland,47.376909,8.541697
+Q223542,1979,Physiology or Medicine,Tufts University,"Medford, MA",USA,42.418478,-71.10353
+Q192651,1911,Physiology or Medicine,Uppsala University,Uppsala,Sweden,59.858503,17.638748
+Q189006,1907,Physiology or Medicine,Institut Pasteur,Paris,France,48.860093,2.355954
+Q28542,2012,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q28542,2012,Economic Sciences,Harvard Business School,"Boston, MA",USA,42.36042,-71.05681
+Q132489,1998,Economic Sciences,Trinity College,Cambridge,United Kingdom,52.194605,0.135092
+Q271757,1956,Physiology or Medicine,"Columbia University Division, Cardio-Pulmonary Laboratory, Bellevue Hospital","New York, NY",USA,40.715758,-74.0113
+Q104104,2010,Physics,University of Manchester,Manchester,United Kingdom,53.478756,-2.245094
+Q223309,1965,Physiology or Medicine,Institut Pasteur,Paris,France,48.860093,2.355954
+Q493956,2020,Physics,University of California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q104607,1963,Physiology or Medicine,University College,London,United Kingdom,51.510235,-0.120852
+Q141147,1977,Physiology or Medicine,Veterans Administration Hospital,"New Orleans, LA",USA,29.96205,-90.070258
+Q202152,2006,Physiology or Medicine,Stanford University School of Medicine,"Stanford, CA",USA,37.424734,-122.163858
+Q204078,2015,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q565544,2023,Physics,Lund University,Lund,Sweden,55.708313,13.199164
+Q192718,2003,Physics,University of Illinois,"Urbana, IL",USA,40.110863,-88.206265
+Q78610,2022,Physics,University of Vienna,Vienna,Austria,48.207646,16.372793
+Q78610,2022,Physics,"Institute for Quantum Optics and Quantum Information, Austrian Academy of Sciences",Vienna,Austria,48.207646,16.372793
+Q189990,1974,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q48977,1952,Chemistry,National Institute for Medical Research,London,United Kingdom,51.510235,-0.120852
+Q155375,1922,Physiology or Medicine,London University,London,United Kingdom,51.510235,-0.120852
+Q60322501,2021,Physiology or Medicine,Scripps Research,"La Jolla, CA",USA,32.832367,-117.265117
+Q60322501,2021,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q4790366,2013,Chemistry,University of Southern California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q233026,1948,Chemistry,Uppsala University,Uppsala,Sweden,59.858503,17.638748
+Q172877,1978,Physics,Bell Laboratories,"Holmdel, NJ",USA,40.34772,-74.17704
+Q708472,2018,Physics,Bell Laboratories,"Holmdel, NJ",USA,40.34772,-74.17704
+Q710597,2015,Physics,Queen's University,Kingston,Canada,44.233333,-76.5
+Q127944,1927,Physics,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q189803,1929,Chemistry,London University,London,United Kingdom,51.510235,-0.120852
+Q295678,1959,Physiology or Medicine,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q190503,1981,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q157239,1945,Chemistry,University of Helsinki,Helsinki,Finland,60.167874,24.958234
+Q298045,2000,Physiology or Medicine,Göteborg University,Gothenburg,Sweden,57.707168,12.003677
+Q152187,1920,Physiology or Medicine,Copenhagen University,Copenhagen,Denmark,55.678127,12.572532
+Q232302,2004,Chemistry,Technion - Israel Institute of Technology,Haifa,Israel,32.794421,34.99034
+Q15118973,2015,Chemistry,University of North Carolina,"Chapel Hill, NC",USA,35.912309,-79.055421
+Q199654,1983,Physiology or Medicine,Cold Spring Harbor Laboratory,"Cold Spring Harbor, NY",USA,40.871483,-73.457548
+Q15900993,2017,Physics,LIGO/VIRGO Collaboration,,,,
+Q15900993,2017,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q202136,2005,Physiology or Medicine,"NHMRC Helicobacter pylori Research Laboratory, QEII Medical Centre",Nedlands,Australia,-31.978899,115.805738
+Q202136,2005,Physiology or Medicine,University of Western Australia,Perth,Australia,-31.95112,115.858506
+Q105830,1976,Physiology or Medicine,The Institute for Cancer Research,"Philadelphia, PA",USA,39.957132,-75.174342
+Q234701,1980,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q201795,2022,Economic Sciences,The Brookings Institution,"Washington, D.C.",USA,38.899065,-77.036523
+Q107423,1975,Physics,Nordita,Copenhagen,Denmark,55.678127,12.572532
+Q354897,2016,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q295768,1982,Physiology or Medicine,Karolinska Institutet,Stockholm,Sweden,59.325371,18.070794
+Q105572,2021,Chemistry,Max-Planck-Institut für Kohlenforschung,Mülheim an der Ruhr,Germany,51.417669,6.88518
+Q3259614,2016,Chemistry,University of Groningen,Groningen,the Netherlands,53.218593,6.566722
+Q237160,1947,Physiology or Medicine,Instituto de Biologia y Medicina Experimental (Institute for Biology and Experimental Medicine),Buenos Aires,Argentina,-34.603443,-58.396729
+Q77081,1991,Physiology or Medicine,Max-Planck-Institut für medizinische Forschung,Heidelberg,Germany,49.39922,8.680522
+Q179493,1977,Economic Sciences,Stockholm School of Economics,Stockholm,Sweden,59.325371,18.070794
+Q192689,1994,Physics,McMaster University,"Hamilton, Ontario",Canada,43.253336,-79.874129
+Q181363,1973,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q80907,2012,Chemistry,Stanford University School of Medicine,"Stanford, CA",USA,37.424734,-122.163858
+Q201452,2011,Physics,Australian National University,Weston Creek,Australia,-35.342586,149.055027
+Q104592,2011,Physiology or Medicine,University of Texas Southwestern Medical Center at Dallas,"Dallas, TX",USA,32.779831,-96.801627
+Q104592,2011,Physiology or Medicine,The Scripps Research Institute,"La Jolla, CA",USA,32.832367,-117.265117
+Q224153,1984,Chemistry,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q192106,1976,Physics,Stanford Linear Accelerator Center,"Stanford, CA",USA,37.424734,-122.163858
+Q162900,1927,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q150630,1906,Physiology or Medicine,Pavia University,Pavia,Italy,45.184853,9.154865
+Q76606,1931,Chemistry,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q76606,1931,Chemistry,I.G. Farbenindustrie A.G.,Heidelberg,Germany,49.39922,8.680522
+Q78501,1947,Physiology or Medicine,Washington University,"St. Louis, MO",USA,38.628133,-90.212222
+Q169366,1936,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q206379,2001,Physics,"University of Colorado, JILA","Boulder, CO",USA,40.014316,-105.269847
+Q187199,1984,Physics,CERN,Geneva,Switzerland,46.203397,6.145957
+Q26322,2009,Physiology or Medicine,Johns Hopkins University School of Medicine,"Baltimore, MD",USA,39.291586,-76.625305
+Q7442,2022,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q7442,2022,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q178103,1950,Physics,Bristol University,Bristol,United Kingdom,51.455112,-2.584545
+Q155525,1984,Physiology or Medicine,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q155371,1966,Physiology or Medicine,"University of Chicago, Ben May Laboratory for Cancer Research","Chicago, IL",USA,41.876228,-87.638416
+Q123026,1920,Physics,Bureau International des Poids et Mesures (International Bureau of Weights and Measures),Sèvres,France,48.821281,2.209692
+Q160522,1917,Physics,Edinburgh University,Edinburgh,United Kingdom,55.955709,-3.207405
+Q184566,1964,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q244998,1987,Chemistry,Du Pont,"Wilmington, DE",USA,39.74413,-75.548713
+Q16389,2009,Physics,Standard Telecommunication Laboratories,Harlow,United Kingdom,51.783333,0.116667
+Q16389,2009,Physics,Chinese University of Hong Kong,Hong Kong,China,22.396428,114.109497
+Q22669757,2020,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q233965,1928,Physiology or Medicine,Institut Pasteur,Tunis,Tunisia,36.810714,10.181034
+Q214851,1913,Physiology or Medicine,Sorbonne University,Paris,France,48.860093,2.355954
+Q181369,1957,Physics,Institute for Advanced Study,"Princeton, NJ",USA,40.359783,-74.668268
+Q107609,1929,Physiology or Medicine,Utrecht University,Utrecht,the Netherlands,52.090276,5.120942
+Q102278,1972,Chemistry,National Institutes of Health,"Bethesda, MD",USA,38.984918,-77.093308
+Q234590,1974,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q234590,1974,Physiology or Medicine,Université Catholique de Louvain,Louvain,Belgium,50.883029,4.713949
+Q77174,1995,Physiology or Medicine,Max-Planck-Institut für Entwicklungsbiologie,Tübingen,Germany,48.521356,9.05796
+Q109582,2010,Economic Sciences,London School of Economics and Political Science,London,United Kingdom,51.510235,-0.120852
+Q109737,2011,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q190697,1997,Physics,Collège de France,Paris,France,48.860093,2.355954
+Q190697,1997,Physics,École Normale Supérieure,Paris,France,48.860093,2.355954
+Q1097475,2023,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q201506,1994,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q133222,1937,Physics,Bell Telephone Laboratories,"New York, NY",USA,40.715758,-74.0113
+Q312575,2003,Economic Sciences,University of California,"San Diego, CA",USA,32.7305,-117.166696
+Q156482,1938,Physiology or Medicine,Ghent University,Ghent,Belgium,51.04699,3.735154
+Q206455,2006,Physiology or Medicine,University of Massachusetts Medical School,"Worcester, MA",USA,42.262587,-71.803964
+Q108576,1976,Physiology or Medicine,National Institutes of Health,"Bethesda, MD",USA,38.984918,-77.093308
+Q109721,2010,Economic Sciences,Northwestern University,"Evanston, IL",USA,42.045791,-87.686963
+Q109721,2010,Economic Sciences,Aarhus University,Aarhus,Denmark,56.157699,10.210669
+Q44111,2011,Chemistry,Technion - Israel Institute of Technology,Haifa,Israel,32.794421,34.99034
+Q115448,1957,Physiology or Medicine,Istituto Superiore di Sanità (Chief Institute of Public Health),Rome,Italy,41.902288,12.506464
+Q202138,1998,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q233950,2002,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q312560,2000,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q295706,1978,Physiology or Medicine,Johns Hopkins University School of Medicine,"Baltimore, MD",USA,39.291586,-76.625305
+Q718581,2024,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q3814528,2024,Chemistry,University of Washington,"Seattle, WA",USA,47.611072,-122.355118
+Q3814528,2024,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q234949,1975,Physiology or Medicine,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q1173928,2021,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q295644,1981,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q40262,2004,Physics,"University of California, Kavli Institute for Theoretical Physics","Santa Barbara, CA",USA,34.419237,-119.702479
+Q726394,2016,Physics,University of Washington,"Seattle, WA",USA,47.611072,-122.355118
+Q61045,2012,Physics,National Institute of Standards and Technology,"Boulder, CO",USA,40.014316,-105.269847
+Q61045,2012,Physics,University of Colorado,"Boulder, CO",USA,40.014316,-105.269847
+Q1174906,2021,Physiology or Medicine,University of California,"San Francisco, CA",USA,37.774498,-122.429706
+Q201853,1996,Physics,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q5237001,2021,Chemistry,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q3022141,2024,Chemistry,Google DeepMind,London,United Kingdom,51.510235,-0.120852
+Q155786,1971,Physics,Imperial College,London,United Kingdom,51.510235,-0.120852
+Q102419,1969,Chemistry,Imperial College,London,United Kingdom,51.510235,-0.120852
+Q312963,1956,Physiology or Medicine,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q124013,2019,Physics,University of Geneva,Geneva,Switzerland,46.203397,6.145957
+Q124013,2019,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q80905,1960,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q135151,1987,Chemistry,University of California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q56855591,2018,Physics,University of Waterloo,Waterloo,Canada,43.466667,-80.516667
+Q7487,1964,Chemistry,"University of Oxford, Royal Society",Oxford,United Kingdom,51.753363,-1.260979
+Q206405,1996,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q185871,2022,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q243193,1993,Economic Sciences,Washington University,"St. Louis, MO",USA,38.628133,-90.212222
+Q88608402,2023,Physiology or Medicine,"Penn Institute for RNA Innovations, University of Pennsylvania","Philadelphia, PA",USA,39.957132,-75.174342
+Q243196,1986,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q310485,1990,Physiology or Medicine,Fred Hutchinson Cancer Research Center,"Seattle, WA",USA,47.611072,-122.355118
+Q183270,1952,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q68118,1971,Physiology or Medicine,Vanderbilt University,"Nashville, TN",USA,36.158474,-86.756442
+Q231292,1932,Physiology or Medicine,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q109726,1992,Physiology or Medicine,University of Washington,"Seattle, WA",USA,47.611072,-122.355118
+Q192566,2006,Economic Sciences,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q43917,1907,Chemistry,Landwirtschaftliche Hochschule (Agricultural College),Berlin,Germany,52.522265,13.406852
+Q5341373,2014,Physiology or Medicine,Norwegian University of Science and Technology (NTNU),Trondheim,Norway,63.430515,10.395053
+Q230612,1943,Physiology or Medicine,Saint Louis University,"St. Louis, MO",USA,38.628133,-90.212222
+Q274123,1995,Physiology or Medicine,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q110101,1950,Physiology or Medicine,Mayo Clinic,"Rochester, MN",USA,44.013985,-92.484608
+Q312585,2004,Economic Sciences,Arizona State University,"Tempe, AZ",USA,33.426418,-111.939193
+Q312585,2004,Economic Sciences,Federal Reserve Bank of Minneapolis,"Minneapolis, MN",USA,44.978196,-93.26663
+Q237499,1958,Physiology or Medicine,Rockefeller Institute for Medical Research,"New York, NY",USA,40.715758,-74.0113
+Q153194,1947,Physics,Department of Scientific and Industrial Research,London,United Kingdom,51.510235,-0.120852
+Q109731,1992,Physiology or Medicine,University of Washington,"Seattle, WA",USA,47.611072,-122.355118
+Q19009,1951,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q273219,1949,Physiology or Medicine,University of Lisbon,Lisbon,Portugal,38.722625,-9.144632
+Q273219,1949,Physiology or Medicine,Neurological Institute,Lisbon,Portugal,38.722625,-9.144632
+Q105927,2010,Chemistry,Purdue University,"West Lafayette, IN",USA,40.425629,-86.907457
+Q135171,1990,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q153761,2009,Economic Sciences,Indiana University,"Bloomington, IN",USA,39.1655,-86.526591
+Q153761,2009,Economic Sciences,Arizona State University,"Tempe, AZ",USA,33.426418,-111.939193
+Q26321,2009,Physiology or Medicine,University of California,"San Francisco, CA",USA,37.774498,-122.429706
+Q70554,1902,Chemistry,Berlin University,Berlin,Germany,52.522265,13.406852
+Q76425,1901,Physiology or Medicine,Marburg University,Marburg,Germany,50.803393,8.766153
+Q173028,1959,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q17280087,2020,Chemistry,Max Planck Unit for the Science of Pathogens,Berlin,Germany,52.522265,13.406852
+Q8753,1938,Physics,Rome University,Rome,Italy,41.902288,12.506464
+Q1351105,2014,Chemistry,"Janelia Research Campus, Howard Hughes Medical Institute","Ashburn, VA",USA,39.043757,-77.487442
+Q205954,2001,Physics,"University of Colorado, JILA","Boulder, CO",USA,40.014316,-105.269847
+Q301438,1995,Physiology or Medicine,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q155529,2000,Physiology or Medicine,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q233051,2007,Economic Sciences,Institute for Advanced Study,"Princeton, NJ",USA,40.359783,-74.668268
+Q169577,1939,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q9123,1908,Chemistry,Victoria University,Manchester,United Kingdom,53.478756,-2.245094
+Q183631,1951,Physics,Trinity College,Dublin,Ireland,53.351676,-6.261504
+Q58054,1945,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q44594,1973,Chemistry,Technical University,Munich,Germany,48.134703,11.581995
+Q71022,1986,Physics,Fritz-Haber-Institut der Max-Planck-Gesellschaft,Berlin,Germany,52.522265,13.406852
+Q77126,1991,Physiology or Medicine,Max-Planck-Institut für Biophysikalische Chemie,Göttingen,Germany,51.539385,9.913113
+Q9130,1933,Physics,Berlin University,Berlin,Germany,52.522265,13.406852
+Q434509,2019,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q359317,2013,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q155790,1963,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q1002250,2016,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q111190,1995,Chemistry,University of California,"Irvine, CA",USA,33.685447,-117.826826
+Q123022,1952,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q44597,1964,Physiology or Medicine,Max-Planck-Institut für Zellchemie,Munich,Germany,48.134703,11.581995
+Q57077,1909,Physics,Strasbourg University,Strasbourg,France,48.573361,7.752464
+Q86970,2023,Physics,Max Planck Institute of Quantum Optics,Garching,Germany,48.250876,11.652813
+Q86970,2023,Physics,Ludwig-Maximilians-Universität München,Munich,Germany,48.134703,11.581995
+Q295999,1998,Physiology or Medicine,University of Texas Medical School at Houston,"Houston, TX",USA,29.769539,-95.389817
+Q211097,2004,Economic Sciences,Carnegie Mellon University,"Pittsburgh, PA",USA,40.440136,-80.008661
+Q211097,2004,Economic Sciences,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q4273363,2018,Chemistry,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q123280,1962,Physiology or Medicine,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q20942818,2026,Physics,University of Wisconsin–Madison,"Madison, WI",USA,43.071835,-89.386688
+Q102291,1922,Chemistry,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q205850,1985,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q151746,2013,Physics,Université Libre de Bruxelles,Brussels,Belgium,50.849243,4.354815
+Q218311,1965,Physiology or Medicine,Institut Pasteur,Paris,France,48.860093,2.355954
+Q103844,2008,Physiology or Medicine,"Regulation of Retroviral Infections Unit, Virology Department, Institut Pasteur",Paris,France,48.860093,2.355954
+Q107450,2004,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q28212107,2025,Physiology or Medicine,Sonoma Biotherapeutics,"San Francisco, CA",USA,37.774498,-122.429706
+Q150989,1935,Chemistry,Institut du Radium,Paris,France,48.860093,2.355954
+Q309885,1954,Physiology or Medicine,Western Reserve University,"Cleveland, OH",USA,41.496386,-81.710675
+Q180350,1923,Physiology or Medicine,University of Toronto,Toronto,Canada,43.654211,-79.384956
+Q191922,1995,Physics,University of California,"Irvine, CA",USA,33.685447,-117.826826
+Q151564,1958,Chemistry,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q151564,1980,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q102830,1921,Chemistry,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q76614,1931,Chemistry,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q76614,1931,Chemistry,I.G. Farbenindustrie A.G.,Mannheim-Rheinau,Germany,49.432189,8.531714
+Q188293,1953,Physics,Groningen University,Groningen,the Netherlands,53.218593,6.566722
+Q57075,1918,Chemistry,Kaiser-Wilhelm-Institut (now Fritz-Haber-Institut) für physikalische Chemie und Electrochemie,Berlin-Dahlem,Germany,52.453739,13.29313
+Q77104,1953,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q77104,1953,Physiology or Medicine,Massachusetts General Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q78482,1923,Chemistry,Graz University,Graz,Austria,47.071923,15.443848
+Q133232,1908,Physics,Sorbonne University,Paris,France,48.860093,2.355954
+Q191020,1992,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q504021,2024,Physiology or Medicine,Massachusetts General Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q504021,2024,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q92894,2024,Physics,University of Toronto,Toronto,Canada,43.654211,-79.384956
+Q274128,1973,Chemistry,Imperial College,London,United Kingdom,51.510235,-0.120852
+Q1247068,2026,Physiology or Medicine,University of Würzburg,Würzburg,Germany,49.791282,9.953253
+Q238716,1961,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q77171,1979,Chemistry,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q222541,2001,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q192603,1994,Chemistry,University of Southern California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q238739,1958,Physiology or Medicine,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q295666,1980,Physiology or Medicine,Jackson Laboratory,"Bar Harbor, ME",USA,44.389205,-68.205617
+Q76951,1943,Chemistry,Stockholm University,Stockholm,Sweden,59.325371,18.070794
+Q219718,1974,Physiology or Medicine,"Yale University, School of Medicine","New Haven, CT",USA,41.307802,-72.932531
+Q76373,2009,Physics,Bell Laboratories,"Murray Hill, NJ",USA,40.695294,-74.399829
+Q179572,2006,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q310487,1988,Physiology or Medicine,Wellcome Research Laboratories,"Research Triangle Park, NC",USA,35.899153,-78.866926
+Q273238,1934,Physiology or Medicine,University of Rochester,"Rochester, NY",USA,43.156356,-77.599235
+Q243534,1982,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q56868017,2018,Chemistry,University of Missouri,Columbia,USA,38.933333,-92.3
+Q133846,1937,Physics,London University,London,United Kingdom,51.510235,-0.120852
+Q106762,1967,Chemistry,Royal Institution of Great Britain,London,United Kingdom,51.510235,-0.120852
+Q245000,1934,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q295724,1967,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q153178,1992,Physics,École Supérieure de Physique et Chimie,Paris,France,48.860093,2.355954
+Q153178,1992,Physics,CERN,Geneva,Switzerland,46.203397,6.145957
+Q77160,1984,Physiology or Medicine,Basel Institute for Immunology,Basel,Switzerland,47.560153,7.58788
+Q271766,1972,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q210960,1983,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q556543,2018,Physics,École Polytechnique,Palaiseau,France,48.714509,2.245748
+Q556543,2018,Physics,University of Michigan,"Ann Arbor, MI",USA,42.281061,-83.745758
+Q184592,1999,Physics,Utrecht University,Utrecht,the Netherlands,52.090276,5.120942
+Q76766,1986,Physics,IBM Zurich Research Laboratory,Rüschlikon,Switzerland,47.305721,8.553687
+Q57192,1939,Physiology or Medicine,Munster University,Munster,Germany,51.962665,7.615851
+Q60066,2007,Chemistry,Fritz-Haber-Institut der Max-Planck-Gesellschaft,Berlin,Germany,52.522265,13.406852
+Q76602,1971,Chemistry,National Research Council of Canada,Ottawa,Canada,45.425881,-75.739951
+Q35703,1988,Physiology or Medicine,Wellcome Research Laboratories,"Research Triangle Park, NC",USA,35.899153,-78.866926
+Q204733,1947,Physiology or Medicine,Washington University,"St. Louis, MO",USA,38.628133,-90.212222
+Q1235614,2021,Physics,Sapienza University of Rome,Rome,Italy,41.902288,12.506464
+Q234145,1963,Chemistry,Institute of Technology,Milan,Italy,45.460249,9.181687
+Q48973,1951,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q273769,1979,Physiology or Medicine,"Central Research Laboratories, EMI",London,United Kingdom,51.510235,-0.120852
+Q1545025,2019,Physiology or Medicine,Johns Hopkins University,"Baltimore, MD",USA,39.291586,-76.625305
+Q36488,1909,Physics,Marconi Wireless Telegraph Co. Ltd.,London,United Kingdom,51.510235,-0.120852
+Q16730042,2021,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q60108,1999,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q60108,1999,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q160518,1912,Physics,Swedish Gas-Accumulator Co.,"Lidingö, Stockholm",Sweden,59.366158,18.135287
+Q57070,1925,Physics,Halle University,Halle,Germany,51.495345,11.965363
+Q107407,2004,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q107462,1968,Physiology or Medicine,University of Wisconsin,"Madison, WI",USA,43.071835,-89.386688
+Q295659,2002,Physiology or Medicine,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q108896,1978,Physiology or Medicine,Johns Hopkins University School of Medicine,"Baltimore, MD",USA,39.291586,-76.625305
+Q54945,1970,Physics,Royal Institute of Technology,Stockholm,Sweden,59.325371,18.070794
+Q155794,1967,Physics,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q76604,1930,Chemistry,Technische Hochschule (Institute of Technology),Munich,Germany,48.134703,11.581995
+Q70532,1989,Physics,University of Washington,"Seattle, WA",USA,47.611072,-122.355118
+Q57191,1953,Physiology or Medicine,Sheffield University,Sheffield,United Kingdom,53.38168,-1.474057
+Q57568,1935,Physiology or Medicine,University of Freiburg im Breisgau,Breisgau,Germany,47.999459,7.84517
+Q76613,1929,Chemistry,Stockholm University,Stockholm,Sweden,59.325371,18.070794
+Q75847,2008,Physiology or Medicine,German Cancer Research Center,Heidelberg,Germany,49.39922,8.680522
+Q179777,1934,Chemistry,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q295691,1989,Physiology or Medicine,University of California School of Medicine,"San Francisco, CA",USA,37.774498,-122.429706
+Q272508,1990,Economic Sciences,City University of New York,"New York, NY",USA,40.715758,-74.0113
+Q77086,1988,Chemistry,Max-Planck-Institut für Biophysik,Frankfurt-on-the-Main,Germany,50.107886,8.691488
+Q5677307,2020,Physiology or Medicine,National Institutes of Health,"Bethesda, MD",USA,38.984918,-77.093308
+Q62891,1913,Physics,Leiden University,Leiden,the Netherlands,52.160787,4.495746
+Q123029,1986,Physics,IBM Zurich Research Laboratory,Rüschlikon,Switzerland,47.305721,8.553687
+Q76610,1927,Chemistry,Munich University,Munich,Germany,48.134703,11.581995
+Q41688,1902,Physics,Leiden University,Leiden,the Netherlands,52.160787,4.495746
+Q354979,2026,Chemistry,Universit&eacute; Paris-Sud,Orsay,France,48.698056,2.1875
+Q41269,1903,Physics,École Polytechnique,Paris,France,48.860093,2.355954
+Q102804,1906,Chemistry,Sorbonne University,Paris,France,48.860093,2.355954
+Q190501,1943,Physiology or Medicine,Polytechnic Institute,Copenhagen,Denmark,55.678127,12.572532
+Q235983,1983,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q190495,1990,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q107422,1985,Chemistry,The Medical Foundation of Buffalo,"Buffalo, NY",USA,42.886435,-78.873198
+Q102406,1979,Chemistry,Purdue University,"West Lafayette, IN",USA,40.425629,-86.907457
+Q71016,2000,Physics,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q273201,1944,Physiology or Medicine,Rockefeller Institute for Medical Research,"New York, NY",USA,40.715758,-74.0113
+Q181529,1978,Economic Sciences,Carnegie Mellon University,"Pittsburgh, PA",USA,40.440136,-80.008661
+Q83598,1946,Physiology or Medicine,Indiana University,"Bloomington, IN",USA,39.1655,-86.526591
+Q48956,1953,Chemistry,University of Freiburg,Breisgau,Germany,47.999459,7.84517
+Q48956,1953,Chemistry,"Staatliches Institut für makromolekulare Chemie (State Research Institute for Macromolecular Chemistry), Freiburg",Breisgau,Germany,47.999459,7.84517
+Q110916,2000,Chemistry,University of Tsukuba,Tsukuba,Japan,36.10461,140.083461
+Q155777,1949,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q155777,1949,Physics,Kyoto University,Kyoto,Japan,35.017709,135.761432
+Q11443689,2014,Physics,Nagoya University,Nagoya,Japan,35.180679,136.918749
+Q71015,1998,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q243536,1975,Physiology or Medicine,University of Wisconsin,"Madison, WI",USA,43.071835,-89.386688
+Q156480,1955,Physiology or Medicine,"Karolinska Institutet, Nobel Medical Institute",Stockholm,Sweden,59.325371,18.070794
+Q155759,1958,Physics,Lomonosov Moscow State University,Moscow,Russia,55.741387,37.618892
+Q155759,1958,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q192703,1958,Physics,Lomonosov Moscow State University,Moscow,Russia,55.741387,37.618892
+Q192703,1958,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q172254,1908,Physiology or Medicine,Institut Pasteur,Paris,France,48.860093,2.355954
+Q183509,1977,Chemistry,Université Libre de Bruxelles,Brussels,Belgium,50.849243,4.354815
+Q183509,1977,Chemistry,University of Texas,"Austin, TX",USA,30.266153,-97.742706
+Q7504,1935,Chemistry,Institut du Radium,Paris,France,48.860093,2.355954
+Q184286,1932,Chemistry,General Electric Company,"Schenectady, NY",USA,42.814412,-73.932739
+Q230652,2004,Chemistry,University of California,"Irvine, CA",USA,33.685447,-117.826826
+Q1673706,2014,Physics,Meijo University,Nagoya,Japan,35.180679,136.918749
+Q1673706,2014,Physics,Nagoya University,Nagoya,Japan,35.180679,136.918749
+Q165969,1944,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q42985,1904,Physiology or Medicine,Military Medical Academy,St. Petersburg,Russia,59.956651,30.333547
+Q192688,1973,Physics,General Electric Company,"Schenectady, NY",USA,42.814412,-73.932739
+Q76687,1987,Physics,IBM Zurich Research Laboratory,Rüschlikon,Switzerland,47.305721,8.553687
+Q76797,1963,Physics,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q311358,1989,Physiology or Medicine,University of California School of Medicine,"San Francisco, CA",USA,37.774498,-122.429706
+Q1700920,2016,Physics,Brown University,"Providence, RI",USA,41.823659,-71.410881
+Q47285,1906,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q182031,2000,Physics,Texas Instruments,"Dallas, TX",USA,32.779831,-96.801627
+Q153210,1988,Physics,CERN,Geneva,Switzerland,46.203397,6.145957
+Q104600,2009,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q104600,2009,Physiology or Medicine,Massachusetts General Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q104600,2009,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q102822,1901,Chemistry,Berlin University,Berlin,Germany,52.522265,13.406852
+Q41585344,2017,Chemistry,University of Lausanne,Lausanne,Switzerland,46.533333,6.633333
+Q231402,1965,Physiology or Medicine,Institut Pasteur,Paris,France,48.860093,2.355954
+Q176643,1996,Economic Sciences,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q19520018,2024,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q106756,1946,Chemistry,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q80884,1935,Physics,Liverpool University,Liverpool,United Kingdom,53.409188,-2.981257
+Q193496,1980,Physics,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q235843,1977,Economic Sciences,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q444270,2013,Physiology or Medicine,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q57066,1925,Physics,Goettingen University,Göttingen,Germany,51.539385,9.913113
+Q312561,2000,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q205353,1986,Economic Sciences,Center for Study of Public Choice,"Fairfax, VA",USA,38.845963,-77.302791
+Q6140731,2018,Physiology or Medicine,Parker Institute for Cancer Immunotherapy,"San Francisco, CA",USA,37.774498,-122.429706
+Q6140731,2018,Physiology or Medicine,University of Texas MD Anderson Cancer Center,"Houston, TX",USA,29.769539,-95.389817
+Q728331,2019,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q190745,1975,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q211776,1981,Economic Sciences,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q83333,1962,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q183181,1969,Economic Sciences,The Netherlands School of Economics,Rotterdam,the Netherlands,51.925205,4.48911
+Q157701,1959,Chemistry,Polarographic Institute of the Czechoslovak Academy of Science,Prague,Czech Republic,50.07507,14.42989
+Q134085,1926,Physics,Sorbonne University,Paris,France,48.860093,2.355954
+Q152760,1980,Physiology or Medicine,"Université de Paris, Laboratoire Immuno-Hématologie",Paris,France,48.860093,2.355954
+Q173994,2014,Economic Sciences,Toulouse School of Economics (TSE),Toulouse,France,43.604154,1.442453
+Q107690,1987,Chemistry,Université Louis Pasteur,Strasbourg,France,48.573361,7.752464
+Q107690,1987,Chemistry,Collège de France,Paris,France,48.860093,2.355954
+Q3169751,2016,Chemistry,University of Strasbourg,Strasbourg,France,48.573361,7.752464
+Q1686435,2017,Physiology or Medicine,University of Maine,"Maine, ME",USA,45.5,-69.0
+Q56068,2020,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q1687170,1997,Chemistry,Aarhus University,Aarhus,Denmark,56.157699,10.210669
+Q187822,1990,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q106733,1985,Chemistry,US Naval Research Laboratory,"Washington, D.C.",USA,38.899065,-77.036523
+Q28833112,2017,Chemistry,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q2899100,2025,Economic Sciences,Northwestern University,"Evanston, IL",USA,42.045791,-87.686963
+Q2899100,2025,Economic Sciences,"Eitan Berglas School of Economics, Tel Aviv University",Tel Aviv,Israel,32.085996,34.781915
+Q76612,1988,Chemistry,University of Texas Southwestern Medical Center at Dallas,"Dallas, TX",USA,32.779831,-96.801627
+Q76612,1988,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q131721,1910,Physics,Amsterdam University,Amsterdam,the Netherlands,52.36942,4.907108
+Q216324,1926,Physiology or Medicine,Copenhagen University,Copenhagen,Denmark,55.678127,12.572532
+Q57092,1919,Physics,Greifswald University,Greifswald,Germany,54.087591,13.390659
+Q106738,2002,Chemistry,Virginia Commonwealth University,"Richmond, VA",USA,37.539879,-77.436615
+Q906529,2019,Chemistry,University of Texas,"Austin, TX",USA,30.266153,-97.742706
+Q949,1956,Physics,University of Illinois,"Urbana, IL",USA,40.110863,-88.206265
+Q949,1972,Physics,University of Illinois,"Urbana, IL",USA,40.110863,-88.206265
+Q272510,1994,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q232295,1962,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q104651,2006,Physics,NASA Goddard Space Flight Center,"Greenbelt, MD",USA,39.004379,-76.875558
+Q237825,1986,Chemistry,University of Toronto,Toronto,Canada,43.654211,-79.384956
+Q555849,2025,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q1365270,2022,Physics,J.F. Clauser & Assoc.,"Walnut Creek, CA",USA,37.906313,-122.064963
+Q62897,1951,Physics,Atomic Energy Research Establishment,"Harwell, Berkshire",United Kingdom,,
+Q135154,1975,Chemistry,University of Sussex,Brighton,United Kingdom,50.82442,-0.143821
+Q271532,2002,Physiology or Medicine,The Wellcome Trust Sanger Institute,Cambridge,United Kingdom,52.194605,0.135092
+Q235184,1997,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q312961,1954,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q312961,1954,Physiology or Medicine,"Research Division of Infectious Diseases, Children's Medical Center","Boston, MA",USA,42.36042,-71.05681
+Q128736,1994,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q106399,1946,Chemistry,Rockefeller Institute for Medical Research,"Princeton, NJ",USA,40.359783,-74.668268
+Q193655,1977,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q391237,2024,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q89620738,2024,Chemistry,Google DeepMind,London,United Kingdom,51.510235,-0.120852
+Q206390,2005,Physics,"University of Colorado, JILA","Boulder, CO",USA,40.014316,-105.269847
+Q206390,2005,Physics,National Institute of Standards and Technology,"Boulder, CO",USA,40.014316,-105.269847
+Q28976188,2025,Physics,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q28976188,2025,Physics,Qolab,"Los Angeles, CA",USA,34.062144,-118.225001
+Q232024,1923,Physiology or Medicine,University of Toronto,Toronto,Canada,43.654211,-79.384956
+Q1701279,2014,Physiology or Medicine,University College,London,United Kingdom,51.510235,-0.120852
+Q233973,1998,Chemistry,Northwestern University,"Evanston, IL",USA,42.045791,-87.686963
+Q184862,1972,Economic Sciences,All Souls College,Oxford,United Kingdom,51.753363,-1.260979
+Q309971,1982,Physiology or Medicine,The Wellcome Research Laboratories,Beckenham,United Kingdom,51.407881,-0.025575
+Q192282,1990,Physiology or Medicine,Brigham and Women's Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q18430,2001,Economic Sciences,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q243532,1944,Physiology or Medicine,Washington University,"St. Louis, MO",USA,38.628133,-90.212222
+Q192685,1993,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q271424,1985,Physiology or Medicine,University of Texas Southwestern Medical Center at Dallas,"Dallas, TX",USA,32.779831,-96.801627
+Q921499,2021,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q218823,1958,Physiology or Medicine,University of Wisconsin,"Madison, WI",USA,43.071835,-89.386688
+Q105605,2011,Physiology or Medicine,University of Strasbourg,Strasbourg,France,48.573361,7.752464
+Q211787,1919,Physiology or Medicine,Brussels University,Brussels,Belgium,50.849243,4.354815
+Q186465,1965,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q110106,1970,Physiology or Medicine,National Institutes of Health,"Bethesda, MD",USA,38.984918,-77.093308
+Q78479,1927,Physiology or Medicine,Vienna University,Vienna,Austria,48.207646,16.372793
+Q122298,1987,Physics,IBM Zurich Research Laboratory,Rüschlikon,Switzerland,47.305721,8.553687
+Q110925,2001,Chemistry,The Scripps Research Institute,"La Jolla, CA",USA,32.832367,-117.265117
+Q110925,2022,Chemistry,Scripps Research,"La Jolla, CA",USA,32.832367,-117.265117
+Q192712,1981,Physics,Uppsala University,Uppsala,Sweden,59.858503,17.638748
+Q935993,2026,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q935993,2026,Physiology or Medicine,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q84405,1930,Physiology or Medicine,Rockefeller Institute for Medical Research,"New York, NY",USA,40.715758,-74.0113
+Q60060,1973,Physiology or Medicine,Zoologisches Institut der Universität München,Munich,Germany,48.134703,11.581995
+Q76624,1963,Chemistry,Max-Planck-Institut für Kohlenforschung,Mülheim an der Ruhr,Germany,51.417669,6.88518
+Q88608397,2023,Physiology or Medicine,Szeged University,Szeged,Hungary,46.25293,20.141511
+Q88608397,2023,Physiology or Medicine,University of Pennsylvania,"Philadelphia, PA",USA,39.957132,-75.174342
+Q309879,1967,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q217734,1981,Chemistry,Kyoto University,Kyoto,Japan,35.017709,135.761432
+Q193503,1982,Physics,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q192592,1972,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q24284511,2026,Chemistry,Tokyo University of Science,Tokyo,Japan,35.680183,139.769373
+Q323320,2017,Physics,LIGO/VIRGO Collaboration,,,,
+Q323320,2017,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q109370,2021,Physics,Max Planck Institute for Meteorology,Hamburg,Germany,53.548276,9.987422
+Q71024,1985,Physics,Max-Planck-Institut für Festkörperforschung,Stuttgart,Germany,48.775924,9.182014
+Q110963,2002,Chemistry,Shimadzu Corp.,Kyoto,Japan,35.017709,135.761432
+Q35698,1964,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q78496,1973,Physiology or Medicine,"Konrad-Lorenz-Institut der Österreichischen Akademie der Wissen­schaften, Forschungsstelle für Ethologie",Altenberg; Grünau im Almtal,Austria,,
+Q78496,1973,Physiology or Medicine,Max-Planck-Institut für Verhaltensphysiologie,Seewiesen,Germany,,
+Q106494,2010,Physics,University of Manchester,Manchester,United Kingdom,53.478756,-2.245094
+Q76595,1950,Chemistry,Cologne University,Cologne,Germany,50.938552,6.957702
+Q110957,2002,Chemistry,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology),Zurich,Switzerland,47.376909,8.541697
+Q110957,2002,Chemistry,The Scripps Research Institute,"La Jolla, CA",USA,32.832367,-117.265117
+Q107405,1968,Chemistry,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q1386049,2013,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q131729,1915,Physics,Victoria University,Manchester,United Kingdom,53.478756,-2.245094
+Q295761,1980,Economic Sciences,University of Pennsylvania,"Philadelphia, PA",USA,39.957132,-75.174342
+Q295869,2001,Physiology or Medicine,Fred Hutchinson Cancer Research Center,"Seattle, WA",USA,47.611072,-122.355118
+Q179852,1973,Physics,IBM Thomas J. Watson Research Center,"Yorktown Heights, NY",USA,41.270532,-73.778044
+Q192695,1988,Physics,Fermi National Accelerator Laboratory,"Batavia, IL",USA,41.849799,-88.314058
+Q82563,1972,Physics,Brown University,"Providence, RI",USA,41.823659,-71.410881
+Q157262,2007,Economic Sciences,University of Minnesota,"Minneapolis, MN",USA,44.978196,-93.26663
+Q107441,1975,Economic Sciences,Academy of Sciences,Moscow,Russia,55.741387,37.618892
+Q122996,1939,Chemistry,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology),Zurich,Switzerland,47.376909,8.541697
+Q133267,1962,Physics,Academy of Sciences,Moscow,Russia,55.741387,37.618892
+Q200136,2004,Physiology or Medicine,Fred Hutchinson Cancer Research Center,"Seattle, WA",USA,47.611072,-122.355118
+Q48983,1954,Chemistry,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q48983,1962,Peace,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q244739,2012,Economic Sciences,University of California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q83297,1904,Physics,Royal Institution of Great Britain,London,United Kingdom,51.510235,-0.120852
+Q157242,1957,Chemistry,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q194646,2023,Chemistry,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q83331,1929,Physics,"Sorbonne University, Institut Henri Poincaré",Paris,France,48.860093,2.355954
+Q309820,1998,Physiology or Medicine,University of California School of Medicine,"Los Angeles, CA",USA,34.062144,-118.225001
+Q155781,1970,Physics,University of Grenoble,Grenoble,France,45.188186,5.724005
+Q230814,1907,Peace,Sorbonne University,Paris,France,48.860093,2.355954
+Q103598,2008,Physiology or Medicine,World Foundation for AIDS Research and Prevention,Paris,France,48.860093,2.355954
+Q178344,1968,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q233985,1970,Chemistry,Institute for Biochemical Research,Buenos Aires,Argentina,-34.603443,-58.396729
+Q285062,2019,Chemistry,"Binghamton University, State University of New York","New York, NY",USA,40.715758,-74.0113
+Q202164,2008,Physics,High Energy Accelerator Research Organization (KEK),Tsukuba,Japan,36.10461,140.083461
+Q76600,1967,Chemistry,Max-Planck-Institut für Physikalische Chemie,Göttingen,Germany,51.539385,9.913113
+Q170741,1924,Physics,Uppsala University,Uppsala,Sweden,59.858503,17.638748
+Q57100,1963,Physics,University of California,"San Diego, CA",USA,32.7305,-117.166696
+Q7186,1911,Chemistry,Sorbonne University,Paris,France,48.860093,2.355954
+Q19045,1995,Chemistry,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q215574,2007,Physiology or Medicine,University of Utah,"Salt Lake City, UT",USA,40.760369,-111.892341
+Q215574,2007,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q110060,1968,Physiology or Medicine,National Institutes of Health,"Bethesda, MD",USA,38.984918,-77.093308
+Q106699,2008,Chemistry,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q903471,2013,Chemistry,Université de Strasbourg,Strasbourg,France,48.573361,7.752464
+Q903471,2013,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q107416,1995,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q60031,1994,Physiology or Medicine,National Institute of Environmental Health Sciences,"Research Triangle Park, NC",USA,35.899153,-78.866926
+Q190766,1974,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q136445350,2025,Physiology or Medicine,Institute for Systems Biology,"Seattle, WA",USA,47.611072,-122.355118
+Q155773,2002,Physics,University of Tokyo,Tokyo,Japan,35.680183,139.769373
+Q105962,1988,Economic Sciences,École Nationale Supérieur des Mines de Paris,Paris,France,48.860093,2.355954
+Q184659,1962,Physiology or Medicine,London University,London,United Kingdom,51.510235,-0.120852
+Q58978,1954,Physics,Edinburgh University,Edinburgh,United Kingdom,55.955709,-3.207405
+Q76807,1969,Physiology or Medicine,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q78480,1962,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q9021,1918,Physics,Berlin University,Berlin,Germany,52.522265,13.406852
+Q46928,1951,Physiology or Medicine,"Laboratories of the Division of Medicine and Public Health, Rockefeller Foundation","New York, NY",USA,40.715758,-74.0113
+Q57067,1914,Physics,Frankfurt-on-the-Main University,Frankfurt-on-the-Main,Germany,50.107886,8.691488
+Q6796222,2014,Physiology or Medicine,Norwegian University of Science and Technology (NTNU),Trondheim,Norway,63.430515,10.395053
+Q49347,1961,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q189741,1988,Physics,"Digital Pathways, Inc.","Mountain View, CA",USA,37.380356,-122.077502
+Q157255,1990,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q1927895,2020,Physiology or Medicine,University of Alberta,Edmonton,Canada,53.544389,-113.490927
+Q1635006,2019,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q6832227,2013,Chemistry,Stanford University School of Medicine,"Stanford, CA",USA,37.424734,-122.163858
+Q1297741,2017,Physiology or Medicine,Brandeis University,"Waltham, MA",USA,42.380556,-71.235
+Q1297741,2017,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q295684,1985,Physiology or Medicine,University of Texas Southwestern Medical Center at Dallas,"Dallas, TX",USA,32.779831,-96.801627
+Q232289,1993,Chemistry,University of British Columbia,Vancouver,Canada,49.282796,-123.120129
+Q1929672,2017,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q381692,2026,Economic Sciences,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q26703310,2025,Physics,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q26703310,2025,Physics,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q26703310,2025,Physics,Google Quantum AI,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q123975,2019,Physics,University of Geneva,Geneva,Switzerland,46.203397,6.145957
+Q47426,1976,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q6914509,2022,Chemistry,University of Copenhagen,Copenhagen,Denmark,55.678127,12.572532
+Q15433043,2023,Chemistry,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q172840,1969,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q295647,1997,Economic Sciences,Long Term Capital Management,"Greenwich, CT",USA,41.02591,-73.628316
+Q271517,1931,Peace,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q189987,1981,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q83557,1964,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q7085,1922,Physics,Copenhagen University,Copenhagen,Denmark,55.678127,12.572532
+Q309876,1984,Physiology or Medicine,Basel Institute for Immunology,Basel,Switzerland,47.560153,7.58788
+Q182964,1903,Physiology or Medicine,Finsen Medical Light Institute,Copenhagen,Denmark,55.678127,12.572532
+Q153890,1973,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q48990,1956,Chemistry,Institute for Chemical Physics of the Academy of Sciences of the USSR,Moscow,Russia,55.741387,37.618892
+Q48990,1956,Chemistry,Lomonosov Moscow State University,Moscow,Russia,55.741387,37.618892
+Q107419,1989,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q204600,1937,Chemistry,Birmingham University,Birmingham,United Kingdom,52.48561,-1.885354
+Q157212,1969,Chemistry,University of Oslo,Oslo,Norway,59.917165,10.750092
+Q232062,2009,Economic Sciences,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q432890,2016,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q216318,2007,Physiology or Medicine,University of North Carolina,"Chapel Hill, NC",USA,35.912309,-79.055421
+Q743252,2025,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q205345,2008,Chemistry,Marine Biological Laboratory (MBL),"Woods Hole, MA",USA,41.527173,-70.672715
+Q205345,2008,Chemistry,Boston University Medical School,"Massachusetts, MA",USA,42.3,-71.8
+Q76616,1950,Chemistry,Kiel University,Kiel,Germany,54.323168,10.121556
+Q57065,1944,Chemistry,Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie,Berlin-Dahlem,Germany,52.453739,13.29313
+Q77173,1936,Physiology or Medicine,Graz University,Graz,Austria,47.071923,15.443848
+Q57132,1922,Physiology or Medicine,Kiel University,Kiel,Germany,54.323168,10.121556
+Q57072,1943,Physics,Carnegie Institute of Technology,"Pittsburgh, PA",USA,40.440136,-80.008661
+Q57127,1910,Chemistry,Goettingen University,Göttingen,Germany,51.539385,9.913113
+Q76464,1931,Physiology or Medicine,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Biologie,Berlin-Dahlem,Germany,52.453739,13.29313
+Q183655,1959,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q169330,1928,Physics,London University,London,United Kingdom,51.510235,-0.120852
+Q184499,1948,Physics,Victoria University,Manchester,United Kingdom,53.478756,-2.245094
+Q102454,1970,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q47480,1933,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q102379,1980,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q106547,2003,Physiology or Medicine,University of Illinois,"Urbana, IL",USA,40.110863,-88.206265
+Q102395,1997,Chemistry,University of California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q57089,1908,Physiology or Medicine,Goettingen University,Göttingen,Germany,51.539385,9.913113
+Q57089,1908,Physiology or Medicine,Königliches Institut für experimentelle Therapie (Royal Institute for Experimental Therapy),Frankfurt-on-the-Main,Germany,50.107886,8.691488
+Q309979,2000,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q135139,1995,Chemistry,Max-Planck-Institut für Chemie,Mainz,Germany,49.992514,8.249395
+Q176351,1974,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q73093,1937,Chemistry,University of Zurich,Zurich,Switzerland,47.376909,8.541697
+Q131112,2008,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q509262,2018,Economic Sciences,NYU Stern School of Business,"New York, NY",USA,40.715758,-74.0113
+Q7151888,2015,Chemistry,Howard Hughes Medical Institute,"Durham, NC",USA,35.994033,-78.898619
+Q7151888,2015,Chemistry,Duke University School of Medicine,"Durham, NC",USA,35.994033,-78.898619
+Q115475,1948,Physiology or Medicine,Laboratorium der Farben-Fabriken J.R. Geigy A.G. (Laboratory of the J.R. Geigy Dye-Factory Co.),Basel,Switzerland,47.560153,7.58788
+Q1359990,2020,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q104575,1912,Chemistry,Toulouse University,Toulouse,France,43.604154,1.442453
+Q76970,1958,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q172118,1946,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q109570,2010,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q102250,2003,Chemistry,Johns Hopkins University School of Medicine,"Baltimore, MD",USA,39.291586,-76.625305
+Q309814,1996,Physiology or Medicine,St. Jude Children's Research Hospital,"Memphis, TN",USA,35.149397,-90.040365
+Q103835,1936,Chemistry,Berlin University,Berlin,Germany,52.522265,13.406852
+Q103835,1936,Chemistry,Kaiser-Wilhelm-Institut (now Max-Planck-Institut) für Physik,Berlin,Germany,52.522265,13.406852
+Q57120,2007,Physics,Forschungszentrum J&uuml;lich,Jülich,Germany,50.92182,6.363146
+Q2075526,2026,Physiology or Medicine,Humboldt University of Berlin,Berlin,Germany,52.522265,13.406852
+Q192112,2013,Physics,University of Edinburgh,Edinburgh,United Kingdom,55.955709,-3.207405
+Q7174757,2025,Economic Sciences,Brown University,"Providence, RI",USA,41.823659,-71.410881
+Q214209,1960,Physiology or Medicine,University College,London,United Kingdom,51.510235,-0.120852
+Q207992,1978,Chemistry,Glynn Research Laboratories,Bodmin,United Kingdom,50.471386,-4.720168
+Q298707,1966,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q24565948,2022,Economic Sciences,Washington University,"St. Louis, MO",USA,38.628133,-90.212222
+Q235651,1950,Physiology or Medicine,Mayo Clinic,"Rochester, MN",USA,44.013985,-92.484608
+Q190770,1977,Physics,Bell Telephone Laboratories,"Murray Hill, NJ",USA,40.695294,-74.399829
+Q57063,1905,Physics,Kiel University,Kiel,Germany,54.323168,10.121556
+Q376364,2025,Economic Sciences,Collège de France,Paris,France,48.860093,2.355954
+Q376364,2025,Economic Sciences,INSEAD,Paris,France,48.860093,2.355954
+Q376364,2025,Economic Sciences,London School of Economics and Political Science,London,United Kingdom,51.510235,-0.120852
+Q312977,1993,Physiology or Medicine,"Massachusetts Institute of Technology (MIT), Center for Cancer Research","Cambridge, MA",USA,42.374024,-71.107306
+Q122921025,2023,Physics,The Ohio State University,"Columbus, OH",USA,39.962222,-83.000556
+Q37463,1903,Physics,École municipale de physique et de chimie industrielles (Municipal School of Industrial Physics and Chemistry),Paris,France,48.860093,2.355954
+Q187224,1991,Physics,Collège de France,Paris,France,48.860093,2.355954
+Q79000,1902,Physics,Amsterdam University,Amsterdam,the Netherlands,52.36942,4.907108
+Q184571,1955,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q172844,1978,Physics,Academy of Sciences,Moscow,Russia,55.741387,37.618892
+Q187988,1969,Economic Sciences,University of Oslo,Oslo,Norway,59.917165,10.750092
+Q217722,1967,Physiology or Medicine,Karolinska Institutet,Stockholm,Sweden,59.325371,18.070794
+Q2128461,2017,Physics,LIGO/VIRGO Collaboration,,,,
+Q2128461,2017,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q213500,1950,Peace,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q105494,2011,Physiology or Medicine,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q740638,2013,Physiology or Medicine,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q740638,2013,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q175519,2002,Physics,University of Pennsylvania,"Philadelphia, PA",USA,39.957132,-75.174342
+Q65807,2020,Physics,Max Planck Institute for Extraterrestrial Physics,Garching,Germany,48.250876,11.652813
+Q65807,2020,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q12830,1994,Economic Sciences,Rheinische Friedrich-Wilhelms-Universität,Bonn,Germany,50.7355,7.098415
+Q109553,1975,Physiology or Medicine,Imperial Cancer Research Fund Laboratory,London,United Kingdom,51.510235,-0.120852
+Q186481,2002,Physics,Associated Universities Inc.,"Washington, D.C.",USA,38.899065,-77.036523
+Q211940,2004,Physiology or Medicine,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q106746,1996,Chemistry,Rice University,"Houston, TX",USA,29.769539,-95.389817
+Q201470,1990,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q106471,2010,Chemistry,University of Delaware,,USA,,
+Q371212,2017,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q1678456,2017,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q309816,1993,Physiology or Medicine,New England Biolabs,"Beverly, MA",USA,42.558789,-70.877268
+Q78483,1938,Chemistry,Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Medizinische Forschung,Heidelberg,Germany,49.39922,8.680522
+Q78483,1938,Chemistry,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q48979,1952,Chemistry,Rowett Research Institute,Bucksburn (Scotland),United Kingdom,57.178448,-2.174872
+Q39246,1965,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q122272,1991,Chemistry,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology),Zurich,Switzerland,47.376909,8.541697
+Q202159,2005,Chemistry,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q23073819,2025,Chemistry,University of Melbourne,Melbourne,Australia,-37.797306,144.929422
+Q219733,1984,Economic Sciences,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q77072,1915,Chemistry,Kaiser-Wilhelm-Institut (now Max-Planck Institut) für Chemie,Berlin-Dahlem,Germany,52.453739,13.29313
+Q77072,1915,Chemistry,Friedrich-Wilhelms-Universität,Berlin,Germany,52.522265,13.406852
+Q78481,1925,Chemistry,Goettingen University,Göttingen,Germany,51.539385,9.913113
+Q185007,1986,Physiology or Medicine,Institute of Cell Biology of the C.N.R.,Rome,Italy,41.902288,12.506464
+Q273279,1981,Chemistry,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q130975,1923,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q189997,1998,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q377265,2020,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q232316,1965,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q78478,1914,Physiology or Medicine,Vienna University,Vienna,Austria,48.207646,16.372793
+Q287542,1997,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q192708,1996,Physics,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q2156948,2026,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q107264,1995,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q110930,1996,Chemistry,Rice University,"Houston, TX",USA,29.769539,-95.389817
+Q295653,2003,Economic Sciences,New York University,"New York, NY",USA,40.715758,-74.0113
+Q108880,1998,Physiology or Medicine,SUNY Health Science Center,"Brooklyn, NY",USA,40.676379,-73.949819
+Q104913,2010,Physiology or Medicine,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q202140,2005,Chemistry,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q130113,1961,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q76623,1988,Chemistry,Max-Planck-Institut für Biochemie,Martinsried,Germany,48.108973,11.452365
+Q157235,2005,Economic Sciences,"University of Jerusalem, Center for RationalityHebrew",Jerusalem,Israel,31.767983,35.213809
+Q80910,2012,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q80910,2012,Chemistry,Duke University Medical Center,"Durham, NC",USA,35.994033,-78.898619
+Q338151,2013,Economic Sciences,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q37193,1905,Physiology or Medicine,Institute for Infectious Diseases,Berlin,Germany,52.522265,13.406852
+Q157268,1987,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q219721,1999,Economic Sciences,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q233355,1966,Chemistry,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q153201,1972,Physics,University of Pennsylvania,"Philadelphia, PA",USA,39.957132,-75.174342
+Q237821,1993,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q108891,1968,Physiology or Medicine,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q171034,1978,Physics,Bell Laboratories,"Holmdel, NJ",USA,40.34772,-74.17704
+Q211482,2003,Chemistry,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q211482,2003,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q295700,1972,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q232949,2007,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q170676,2006,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q242169,1977,Physiology or Medicine,The Salk Institute,"San Diego, CA",USA,32.7305,-117.166696
+Q193803,2020,Physics,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q232305,1981,Physiology or Medicine,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q200470,2008,Chemistry,University of California,"San Diego, CA",USA,32.7305,-117.166696
+Q200470,2008,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q116064,1996,Physiology or Medicine,"University of Zurich, Institute of Experimental Immunology",Zurich,Switzerland,47.376909,8.541697
+Q235834,1967,Chemistry,Institute of Physical Chemistry,Cambridge,United Kingdom,52.194605,0.135092
+Q188113,1991,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q102034,1902,Physiology or Medicine,University College,Liverpool,United Kingdom,53.409188,-2.981257
+Q107402,1977,Physiology or Medicine,Veterans Administration Hospital,"Bronx, NY",USA,40.845711,-73.870774
+Q64188,2005,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q44286,1961,Physics,Technical University,Munich,Germany,48.134703,11.581995
+Q44286,1961,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q239067,1992,Chemistry,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q156286,1993,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q157210,2001,Chemistry,Nagoya University,Nagoya,Japan,35.180679,136.918749
+Q205667,1969,Physiology or Medicine,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q192715,1976,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q150526,1906,Physiology or Medicine,Madrid University,Madrid,Spain,40.423203,-3.693965
+Q21061207,2015,Physiology or Medicine,Kitasato University,Tokyo,Japan,35.680183,139.769373
+Q106949,2011,Physics,Lawrence Berkeley National Laboratory,"Berkeley, CA",USA,37.87179,-122.274715
+Q106949,2011,Physics,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q232308,1952,Physiology or Medicine,Rutgers University,"New Brunswick, NJ",USA,40.485758,-74.450925
+Q109588,2012,Physics,Collège de France,Paris,France,48.860093,2.355954
+Q109588,2012,Physics,École Normale Supérieure,Paris,France,48.860093,2.355954
+Q233957,1959,Physiology or Medicine,"New York University, College of Medicine","New York, NY",USA,40.715758,-74.0113
+Q107420,1979,Physics,"Harvard University, Lyman Laboratory","Cambridge, MA",USA,42.374024,-71.107306
+Q17502433,2025,Physiology or Medicine,The University of Osaka,Osaka,Japan,34.693756,135.50145
+Q80917,2012,Physiology or Medicine,Kyoto University,Kyoto,Japan,35.017709,135.761432
+Q80917,2012,Physiology or Medicine,Gladstone Institutes,"San Francisco, CA",USA,37.774498,-122.429706
+Q730065,2014,Physics,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q102266,1989,Chemistry,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q1461050,2024,Economic Sciences,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q192577,1971,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q104779,1984,Physics,CERN,Geneva,Switzerland,46.203397,6.145957
+Q184563,1965,Physics,Tokyo University of Education,Tokyo,Japan,35.680183,139.769373
+Q37064,1945,Physiology or Medicine,London University,London,United Kingdom,51.510235,-0.120852
+Q272519,1979,Economic Sciences,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q4517,1970,Physiology or Medicine,University College,London,United Kingdom,51.510235,-0.120852
+Q60429,1930,Physics,Calcutta University,Calcutta,India,22.579858,88.368101
+Q213504,1932,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q48986,1956,Chemistry,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q193550,1960,Physiology or Medicine,Walter and Eliza Hall Institute for Medical Research,Melbourne,Australia,-37.797306,144.929422
+Q233976,1929,Physiology or Medicine,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q1545000,2018,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q157250,1996,Chemistry,University of Sussex,Brighton,United Kingdom,50.82442,-0.143821
+Q72194,1936,Physiology or Medicine,National Institute for Medical Research,London,United Kingdom,51.510235,-0.120852
+Q137106,1945,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q376243,2016,Chemistry,Northwestern University,"Evanston, IL",USA,42.045791,-87.686963
+Q110974,1988,Physiology or Medicine,"London University, King's College Hospital Medical School",London,United Kingdom,51.510235,-0.120852
+Q81218,2012,Physiology or Medicine,Gurdon Institute,Cambridge,United Kingdom,52.194605,0.135092
+Q273223,1963,Physiology or Medicine,Australian National University,Canberra,Australia,-35.280192,149.130915
+Q207719,2007,Physiology or Medicine,Cardiff University,Cardiff,United Kingdom,51.484043,-3.169346
+Q189485,1977,Physics,University of Cambridge,Cambridge,United Kingdom,52.194605,0.135092
+Q219716,2001,Physiology or Medicine,Imperial Cancer Research Fund,London,United Kingdom,51.510235,-0.120852
+Q2075967,2019,Physiology or Medicine,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q2075967,2019,Physiology or Medicine,Francis Crick Institute,London,United Kingdom,51.510235,-0.120852
+Q243601,2003,Physiology or Medicine,"University of Nottingham, School of Physics and Astronomy",Nottingham,United Kingdom,52.954408,-1.154957
+Q49351,1947,Chemistry,University of Oxford,Oxford,United Kingdom,51.753363,-1.260979
+Q950726,1904,Chemistry,University College,London,United Kingdom,51.510235,-0.120852
+Q110952,1972,Chemistry,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q155380,1997,Physiology or Medicine,University of California School of Medicine,"San Francisco, CA",USA,37.774498,-122.429706
+Q232299,1986,Physiology or Medicine,Vanderbilt University School of Medicine,"Nashville, TN",USA,36.158474,-86.756442
+Q91410,2014,Chemistry,Max Planck Institute for Biophysical Chemistry,Göttingen,Germany,51.539385,9.913113
+Q91410,2014,Chemistry,German Cancer Research Center,Heidelberg,Germany,49.39922,8.680522
+Q172466,1997,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q179282,1979,Physics,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q148109,1983,Physics,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q295696,1982,Physiology or Medicine,Karolinska Institutet,Stockholm,Sweden,59.325371,18.070794
+Q11401680,2025,Chemistry,Kyoto University,Kyoto,Japan,35.017709,135.761432
+Q108602,1987,Physiology or Medicine,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q80956,1903,Chemistry,Stockholm University,Stockholm,Sweden,59.325371,18.070794
+Q170342,2022,Physiology or Medicine,Max Planck Institute for Evolutionary Anthropology,Leipzig,Germany,51.339522,12.384015
+Q170342,2022,Physiology or Medicine,Okinawa Institute of Science and Technology,Okinawa,Japan,26.212222,127.680833
+Q170342,2022,Physiology or Medicine,Leipzig University,Leipzig,Germany,51.339522,12.384015
+Q234463,2002,Physiology or Medicine,The Molecular Sciences Institute,"Berkeley, CA",USA,37.87179,-122.274715
+Q3675789,2021,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q115490,1950,Physiology or Medicine,Basel University,Basel,Switzerland,47.560153,7.58788
+Q11538917,2015,Physics,University of Tokyo,Kashiwa,Japan,35.867583,139.97575
+Q2395341,2018,Physiology or Medicine,Kyoto University,Kyoto,Japan,35.017709,135.761432
+Q186391,1926,Chemistry,Uppsala University,Uppsala,Sweden,59.858503,17.638748
+Q115478,1909,Physiology or Medicine,Berne University,Bern,Switzerland,46.948471,7.445402
+Q71013,2005,Physics,Max Planck Institute of Quantum Optics,Garching,Germany,48.250876,11.652813
+Q71013,2005,Physics,Ludwig-Maximilians-Universität München,Munich,Germany,48.134703,11.581995
+Q189465,1914,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q233947,1979,Economic Sciences,University of Chicago,"Chicago, IL",USA,41.876228,-87.638416
+Q109559,2009,Chemistry,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q109559,2009,Chemistry,Howard Hughes Medical Institute,,USA,,
+Q206460,2005,Economic Sciences,"University of Maryland, Department of Economics and School of Public Policy","College Park, MD",USA,38.989633,-76.936918
+Q97270,2013,Physiology or Medicine,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q97270,2013,Physiology or Medicine,Howard Hughes Medical Institute,,USA,,
+Q177681,1933,Physiology or Medicine,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q310131,1954,Physiology or Medicine,"Research Division of Infectious Diseases, Children's Medical Center","Boston, MA",USA,42.36042,-71.05681
+Q107964,2011,Economic Sciences,New York University,"New York, NY",USA,40.715758,-74.0113
+Q135180,1989,Chemistry,University of Colorado,"Boulder, CO",USA,40.014316,-105.269847
+Q309977,2001,Physiology or Medicine,Imperial Cancer Research Fund,London,United Kingdom,51.510235,-0.120852
+Q110968,1975,Economic Sciences,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q1886068,2015,Chemistry,Francis Crick Institute,Hertfordshire,United Kingdom,,
+Q1886068,2015,Chemistry,Clare Hall Laboratory,Hertfordshire,United Kingdom,,
+Q271421,1981,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q202168,2008,Physics,Kyoto Sangyo University,Kyoto,Japan,35.017709,135.761432
+Q202168,2008,Physics,"Yukawa Institute for Theoretical Physics (YITP), Kyoto University",Kyoto,Japan,35.017709,135.761432
+Q208124,1989,Economic Sciences,University of Oslo,Oslo,Norway,59.917165,10.750092
+Q183679,1957,Physics,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q462843,2015,Physiology or Medicine,China Academy of Traditional Chinese Medicine,Beijing,China,39.9042,116.407396
+Q237142,1970,Physiology or Medicine,Karolinska Institutet,Stockholm,Sweden,59.325371,18.070794
+Q206499,1980,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q60061,2009,Chemistry,MRC Laboratory of Molecular Biology,Cambridge,United Kingdom,52.194605,0.135092
+Q295717,2002,Economic Sciences,George Mason University,"Fairfax, VA",USA,38.845963,-77.302791
+Q983858,2024,Physiology or Medicine,UMass Chan Medical School,"Worcester, MA",USA,42.262587,-71.803964
+Q78520,1936,Physics,Innsbruck University,Innsbruck,Austria,47.26982,11.404881
+Q104582,1912,Chemistry,Nancy University,Nancy,France,48.691336,6.185111
+Q33128,1955,Chemistry,Cornell University,"Ithaca, NY",USA,42.444089,-76.50095
+Q104668,2003,Physics,P.N. Lebedev Physical Institute,Moscow,Russia,55.741387,37.618892
+Q83501,1975,Chemistry,Eidgenössische Technische Hochschule (Swiss Federal Institute of Technology),Zurich,Switzerland,47.376909,8.541697
+Q217486,1980,Chemistry,"Harvard University, Biological Laboratories","Cambridge, MA",USA,42.374024,-71.107306
+Q184577,1956,Physics,Bell Telephone Laboratories,"Murray Hill, NJ",USA,40.695294,-74.399829
+Q115470,1949,Physiology or Medicine,University of Zurich,Zurich,Switzerland,47.376909,8.541697
+Q78510,1998,Chemistry,University of California,"Santa Barbara, CA",USA,34.419237,-119.702479
+Q76474,1954,Physics,University of Heidelberg,Heidelberg,Germany,49.39922,8.680522
+Q76474,1954,Physics,Max-Planck-Institut für medizinische Forschung,Heidelberg,Germany,49.39922,8.680522
+Q57125,1920,Chemistry,Berlin University,Berlin,Germany,52.522265,13.406852
+Q44061,1973,Economic Sciences,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q105937,1946,Chemistry,Rockefeller Institute for Medical Research,"Princeton, NJ",USA,40.359783,-74.668268
+Q115495,1978,Physiology or Medicine,Biozentrum der Universität,Basel,Switzerland,47.560153,7.58788
+Q77152,1956,Physiology or Medicine,Mainz University,Mainz,Germany,49.992514,8.249395
+Q40904,1932,Physics,Leipzig University,Leipzig,Germany,51.339522,12.384015
+Q35149,1901,Physics,Munich University,Munich,Germany,48.134703,11.581995
+Q12658,1909,Chemistry,Leipzig University,Leipzig,Germany,51.339522,12.384015
+Q57068,1911,Physics,Würzburg University,Würzburg,Germany,49.791282,9.953253
+Q190486,1960,Chemistry,University of California,"Los Angeles, CA",USA,34.062144,-118.225001
+Q73058,2009,Physics,Bell Laboratories,"Murray Hill, NJ",USA,40.695294,-74.399829
+Q189488,1924,Physiology or Medicine,Leiden University,Leiden,the Netherlands,52.160787,4.495746
+Q46120,1983,Physics,California Institute of Technology (Caltech),"Pasadena, CA",USA,34.150071,-118.142111
+Q163415,1956,Physics,"Semiconductor Laboratory of Beckman Instruments, Inc.","Mountain View, CA",USA,37.380356,-122.077502
+Q133747,1915,Physics,University College,London,United Kingdom,51.510235,-0.120852
+Q21061212,2015,Physiology or Medicine,Drew University,"Madison, NJ",USA,40.759823,-74.417097
+Q562481,2018,Economic Sciences,Yale University,"New Haven, CT",USA,41.307802,-72.932531
+Q190756,1997,Physics,National Institute of Standards and Technology,"Gaithersburg, MD",USA,39.143854,-77.201504
+Q1387059,2014,Chemistry,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q110073,1949,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q274111,1990,Economic Sciences,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q1603351,2019,Physiology or Medicine,Harvard Medical School,"Boston, MA",USA,42.36042,-71.05681
+Q1603351,2019,Physiology or Medicine,Howard Hughes Medical Institute,"Chevy Chase, MD",USA,38.994934,-77.077369
+Q1603351,2019,Physiology or Medicine,Dana-Farber Cancer Institute,"Boston, MA",USA,42.36042,-71.05681
+Q1603351,2019,Physiology or Medicine,Brigham and Women's Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q156492,1972,Chemistry,Rockefeller University,"New York, NY",USA,40.715758,-74.0113
+Q110935,1976,Chemistry,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q80323,1934,Physiology or Medicine,Harvard University,"Cambridge, MA",USA,42.374024,-71.107306
+Q80323,1934,Physiology or Medicine,Peter Brent Brigham Hospital,"Boston, MA",USA,42.36042,-71.05681
+Q295673,1996,Economic Sciences,Columbia University,"New York, NY",USA,40.715758,-74.0113
+Q186497,1955,Physics,Stanford University,"Stanford, CA",USA,37.424734,-122.163858
+Q76462,2001,Physics,Massachusetts Institute of Technology (MIT),"Cambridge, MA",USA,42.374024,-71.107306
+Q57227,1989,Physics,University of Bonn,Bonn,Germany,50.7355,7.098415
+Q65989,1945,Physics,Princeton University,"Princeton, NJ",USA,40.359783,-74.668268
+Q188120,2008,Physics,"Enrico Fermi Institute, University of Chicago","Chicago, IL",USA,41.876228,-87.638416
+Q8056214,2016,Physiology or Medicine,Tokyo Institute of Technology,Tokyo,Japan,35.680183,139.769373
+Q243190,1986,Chemistry,University of California,"Berkeley, CA",USA,37.87179,-122.274715
+Q202146,2005,Chemistry,Institut Français du Pétrole,Rueil-Malmaison,France,48.880993,2.176074
+Q183279,2000,Physics,A.F. Ioffe Physico-Technical Institute,St. Petersburg,Russia,59.956651,30.333547

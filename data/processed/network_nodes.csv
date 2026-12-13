@@ -1,0 +1,654 @@
+qid,name_ja,name_en,is_laureate,first_award_year,nobel_id,gender,birth_year,death_year,birth_city,birth_country,birth_lat,birth_lon,role,laureate_links
+Q1000934,チャールズ・クリスチャン・ローリッセン,Charles Lauritsen,False,,,,,,,,,,bridge,2
+Q1002250,ダンカン・ホールデン,F. Duncan M. Haldane,True,2016.0,929.0,male,1951.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q102169582,,Andrew Lees,False,,,,,,,,,,bridge,2
+Q102291,フランシス・アストン,Francis W. Aston,True,1922.0,180.0,male,1877.0,,Harborne,United Kingdom,52.45,-1.97,laureate,
+Q102307492,,Pieter Coenraad Frederik Frowein,False,,,,,,,,,,bridge,2
+Q102352442,,Philip Moss Platzman,False,,,,,,,,,,bridge,2
+Q102352669,,Sam M. Berman,False,,,,,,,,,,bridge,2
+Q102352677,,Carl Iddings,False,,,,,,,,,,bridge,2
+Q102352678,,Henry Hoyt Hilton,False,,,,,,,,,,bridge,2
+Q102406,ハーバート・ブラウン,Herbert C. Brown,True,1979.0,252.0,male,1912.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q102441006,,Danilo Guaitoli,False,,,,,,,,,,bridge,2
+Q102449054,,Patricia Cortés,False,,,,,,,,,,bridge,2
+Q102454,ポール・サミュエルソン,Paul A. Samuelson,True,1970.0,679.0,male,1915.0,,"Gary, IN",USA,41.580833,-87.345556,laureate,
+Q102455105,,Michael Peters,False,,,,,,,,,,bridge,2
+Q102477660,,Christopher Arthur Spohr,False,,,,,,,,,,bridge,2
+Q102513255,,"Alexander S. Kelso, Jr.",False,,,,,,,,,,bridge,2
+Q102513291,,Mark Stegeman,False,,,,,,,,,,bridge,2
+Q102528644,,Ezra Henry Friedman,False,,,,,,,,,,bridge,2
+Q102528658,,Jaime Ortega,False,,,,,,,,,,bridge,2
+Q102528837,,Giovanni Reggiani,False,,,,,,,,,,bridge,2
+Q102531508,ウィース・エリック・ゴートン,Eric Weese,False,,,,,,,,,,bridge,2
+Q102535708,,Camilo García-Jimeno,False,,,,,,,,,,bridge,2
+Q102549371,,Cynthia Kinnan,False,,,,,,,,,,bridge,2
+Q102549415,,Daniel Keniston,False,,,,,,,,,,bridge,2
+Q102549455,,Marti Mestieri,False,,,,,,,,,,bridge,2
+Q102549538,,Amir Kermani,False,,,,,,,,,,bridge,2
+Q102569742,,John H. Johnson,False,,,,,,,,,,bridge,2
+Q102570608,,Sean May,False,,,,,,,,,,bridge,2
+Q102570654,,Daniel L. Chen,False,,,,,,,,,,bridge,2
+Q102570683,,Alexis León,False,,,,,,,,,,bridge,2
+Q102570710,,David P. Sims,False,,,,,,,,,,bridge,2
+Q102589284,,Quy Toan Do,False,,,,,,,,,,bridge,2
+Q102589315,,Todd A. Gormley,False,,,,,,,,,,bridge,2
+Q102589343,,Leopoldo Fergusson,False,,,,,,,,,,bridge,2
+Q102607157,,Christopher Sleet,False,,,,,,,,,,bridge,2
+Q102609925,,Najy Benhassine,False,,,,,,,,,,bridge,2
+Q102617278,,Sara Hernández,False,,,,,,,,,,bridge,2
+Q102622430,,Hongliang Zhang,False,,,,,,,,,,bridge,2
+Q102622820,,Siu Fai Leung,False,,,,,,,,,,bridge,2
+Q102643979,,David Jiménez Gómez,False,,,,,,,,,,bridge,2
+Q102644031,,Marco Di Maggio,False,,,,,,,,,,bridge,2
+Q102644101,,Horacio Larreguy,False,,,,,,,,,,bridge,2
+Q102648064,,Shawn Allen Cole,False,,,,,,,,,,bridge,2
+Q102648073,,Bruno Ferman,False,,,,,,,,,,bridge,2
+Q102679405,,Samuel Jaime Pienknagura,False,,,,,,,,,,bridge,2
+Q102682455,,James N. Brown,False,,,,,,,,,,bridge,2
+Q102688774,,Maryam Farboodi,False,,,,,,,,,,bridge,2
+Q102734661,,Ernst Schaumburg,False,,,,,,,,,,bridge,2
+Q102789950,,Pablo Querubín,False,,,,,,,,,,bridge,2
+Q102822,ヤコブス・ヘンリクス・ファント・ホッフ,Jacobus H. van 't Hoff,True,1901.0,160.0,male,1852.0,,Rotterdam,the Netherlands,51.925205,4.48911,laureate,
+Q102830,フレデリック・ソディ,Frederick Soddy,True,1921.0,179.0,male,1877.0,,Eastbourne,United Kingdom,50.766389,0.286111,laureate,
+Q102867291,,Hildegard Geest,False,,,,,,,,,,bridge,2
+Q102867319,,Gerhard Martin,False,,,,,,,,,,bridge,2
+Q102885085,,Michael Gofman,False,,,,,,,,,,bridge,2
+Q102895202,,Vai-Lam Mui,False,,,,,,,,,,bridge,2
+Q102898639,,Chiong-long Kuo,False,,,,,,,,,,bridge,2
+Q102898715,,Stefano George Athanasoulis,False,,,,,,,,,,bridge,2
+Q102910103,,Willem van der Grinten,False,,,,,,,,,,bridge,2
+Q102910177,,Horst Müller,False,,,,,,,,,,bridge,2
+Q102965058,,Cong Minh Trinh,False,,,,,,,,,,bridge,2
+Q102991938,,Thad W. Mirer,False,,,,,,,,,,bridge,2
+Q103018142,,Mikhail Mikhailovich Klimenko,False,,,,,,,,,,bridge,2
+Q103042481,,Ramon Brewster Hoff,False,,,,,,,,,,bridge,2
+Q103379279,,Afshin Nikzad,False,,,,,,,,,,bridge,2
+Q103835,ピーター・デバイ,Peter Debye,True,1936.0,195.0,male,1884.0,,Maastricht,the Netherlands,50.866667,5.683333,laureate,
+Q103854,オーゲ・ニールス・ボーア,Aage N. Bohr,True,1975.0,102.0,male,1922.0,,Copenhagen,Denmark,55.678127,12.572532,laureate,
+Q104104,アンドレ・ガイム,Andre Geim,True,2010.0,849.0,male,1958.0,,Sochi,Russia,43.585484,39.72311,laureate,
+Q104600,ジャック・W・ショスタク,Jack W. Szostak,True,2009.0,837.0,male,1952.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q104668,ヴィタリー・ギンツブルク,Vitaly L. Ginzburg,True,2003.0,767.0,male,1916.0,,Moscow,Russia,55.741387,37.618892,laureate,
+Q105927,根岸英一,Ei-ichi Negishi,True,2010.0,852.0,male,1935.0,,Changchun,China,43.9,125.2,laureate,
+Q105949,鈴木章,Akira Suzuki,True,2010.0,853.0,male,1930.0,,Mukawa,Japan,42.57475,141.92675,laureate,
+Q105962,モーリス・アレ,Maurice Allais,True,1988.0,702.0,male,1911.0,,Paris,France,48.860093,2.355954,laureate,
+Q106399,ジョン・ノースロップ,John H. Northrop,True,1946.0,205.0,male,1891.0,,"Yonkers, NY",USA,40.941389,-73.864444,laureate,
+Q106454,アダム・リース,Adam G. Riess,True,2011.0,866.0,male,1969.0,,"Washington, D.C.",USA,38.899065,-77.036523,laureate,
+Q106494,コンスタンチン・ノボセロフ,Konstantin Novoselov,True,2010.0,850.0,male,1974.0,,Nizhny Tagil,Russia,57.905148,59.950848,laureate,
+Q106733,ジェローム・カール,Jerome Karle,True,1985.0,263.0,male,1918.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q106756,ジェームズ・サムナー,James B. Sumner,True,1946.0,204.0,male,1887.0,,"Canton, MA",USA,42.158333,-71.145278,laureate,
+Q106762,ジョージ・ポーター,George Porter,True,1967.0,235.0,male,1920.0,,Stainforth,United Kingdom,53.595833,-1.025278,laureate,
+Q106949,ソール・パールマッター,Saul Perlmutter,True,2011.0,864.0,male,1959.0,,"Champaign-Urbana, IL",USA,40.109383,-88.227287,laureate,
+Q107264,ロバート・ルーカス,Robert E. Lucas Jr.,True,1995.0,714.0,male,1937.0,,"Yakima, WA",USA,46.601944,-120.507778,laureate,
+Q107405,ラルス・オンサーガー,Lars Onsager,True,1968.0,236.0,male,1903.0,,Oslo,Norway,59.917165,10.750092,laureate,
+Q107407,H. デビッド・ポリツァー,H. David Politzer,True,2004.0,777.0,male,1949.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q107416,マーチン・パール,Martin L. Perl,True,1995.0,147.0,male,1927.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q107419,ノーマン・ラムゼー,Norman F. Ramsey,True,1989.0,135.0,male,1915.0,,"Washington, D.C.",USA,38.899065,-77.036523,laureate,
+Q107420,シェルドン・グラショー,Sheldon Glashow,True,1979.0,113.0,male,1932.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q107422,ハーバート・ハウプトマン,Herbert A. Hauptman,True,1985.0,262.0,male,1917.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q107423,ベン・ロイ・モッテルソン,Ben R. Mottelson,True,1975.0,103.0,male,1926.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q107450,フランク・ウィルチェック,Frank Wilczek,True,2004.0,778.0,male,1951.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q107462,ハー・ゴビンド・コラナ,H. Gobind Khorana,True,1968.0,389.0,male,1922.0,,Raipur,India,21.251788,81.629678,laureate,
+Q107690,ジャン＝マリー・レーン,Jean-Marie Lehn,True,1987.0,268.0,male,1939.0,,Rosheim,France,48.496422,7.469883,laureate,
+Q107964,トーマス・サージェント,Thomas J. Sargent,True,2011.0,872.0,male,1943.0,,"Pasadena, CA",USA,34.150071,-118.142111,laureate,
+Q108602,利根川進,Susumu Tonegawa,True,1987.0,436.0,male,1939.0,,Nagoya,Japan,35.180679,136.918749,laureate,
+Q109553,レナート・ドゥルベッコ,Renato Dulbecco,True,1975.0,407.0,male,1914.0,,Catanzaro,Italy,38.909244,16.588033,laureate,
+Q109559,トマス・A・スタイツ,Thomas A. Steitz,True,2009.0,842.0,male,1940.0,,"Milwaukee, WI",USA,43.05,-87.95,laureate,
+Q109570,ピーター・ダイアモンド,Peter A. Diamond,True,2010.0,856.0,male,1940.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q109582,クリストファー・ピサリデス,Christopher A. Pissarides,True,2010.0,858.0,male,1948.0,,Nicosia,Cyprus,35.175808,33.368561,laureate,
+Q109588,セルジュ・アロシュ,Serge Haroche,True,2012.0,876.0,male,1944.0,,Casablanca,Morocco,33.599167,-7.62,laureate,
+Q109721,デール・モーテンセン,Dale T. Mortensen,True,2010.0,857.0,male,1939.0,,"Enterprise, OR",USA,45.424167,-117.276944,laureate,
+Q109737,クリストファー・シムズ,Christopher A. Sims,True,2011.0,873.0,male,1942.0,,"Washington, D.C.",USA,38.899065,-77.036523,laureate,
+Q1097475,クラウディア・ゴールディン,Claudia Goldin,True,2023.0,1034.0,female,1946.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q110073,ウイリアム・ジオーク,William F. Giauque,True,1949.0,209.0,male,1895.0,,Niagara Falls,Canada,43.116667,-79.066667,laureate,
+Q110935,ウィリアム・リプスコム,William Lipscomb,True,1976.0,249.0,male,1919.0,,"Cleveland, OH",USA,41.496386,-81.710675,laureate,
+Q110952,スタンフォード・ムーア,Stanford Moore,True,1972.0,242.0,male,1913.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q110968,チャリング・クープマンス,Tjalling C. Koopmans,True,1975.0,687.0,male,1910.0,,'s Graveland,the Netherlands,52.243889,5.121111,laureate,
+Q111190,フランク・シャーウッド・ローランド,F. Sherwood Rowland,True,1995.0,283.0,male,1927.0,,"Delaware, OH",USA,40.298889,-83.071944,laureate,
+Q111512444,,"William M. Fairbank, Jr.",False,,,,,,,,,,bridge,2
+Q112654775,,Ishac Diwan,False,,,,,,,,,,bridge,2
+Q11443689,天野浩,Hiroshi Amano,True,2014.0,907.0,male,1960.0,,Hamamatsu,Japan,34.710979,137.725937,laureate,
+Q11538917,梶田隆章,Takaaki Kajita,True,2015.0,919.0,male,1959.0,,Higashimatsuyama,Japan,36.042152,139.399796,laureate,
+Q115490,タデウシュ・ライヒスタイン,Tadeus Reichstein,True,1950.0,350.0,male,1897.0,,Wloclawek,Poland,52.647633,19.068357,laureate,
+Q1173928,デイヴィッド・カード,David Card,True,2021.0,1007.0,male,1956.0,,Guelph,Canada,43.546051,-80.249329,laureate,
+Q1174906,デイヴィッド・ジュリアス,David Julius,True,2021.0,997.0,male,1955.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q1176634,,David Shoenberg,False,,,,,,,,,,bridge,2
+Q118533,マックス・ベルクマン,Max Bergmann,False,,,,,,,,,,bridge,3
+Q122298,カール・アレクサンダー・ミュラー,K. Alex Müller,True,1987.0,131.0,male,1927.0,,Basel,Switzerland,47.560153,7.58788,laureate,
+Q122996,レオポルト・ルジチカ,Leopold Ruzicka,True,1939.0,200.0,male,1887.0,,Vukovar,Croatia,45.345576,19.000574,laureate,
+Q123022,フェリックス・ブロッホ,Felix Bloch,True,1952.0,58.0,male,1905.0,,Zurich,Switzerland,47.376909,8.541697,laureate,
+Q123029,ハインリッヒ・ローラー,Heinrich Rohrer,True,1986.0,129.0,male,1933.0,,Buchs,Switzerland,47.195724,8.719459,laureate,
+Q123280,フランシス・クリック,Francis Crick,True,1962.0,372.0,male,1916.0,,Northampton,United Kingdom,52.233333,-0.9,laureate,
+Q123975,ミシェル・マイヨール,Michel Mayor,True,2019.0,974.0,male,1942.0,,Lausanne,Switzerland,46.533333,6.633333,laureate,
+Q124013,ディディエ・ケロー,Didier Queloz,True,2019.0,975.0,male,1966.0,,Geneva,Switzerland,46.203397,6.145957,laureate,
+Q12658,ヴィルヘルム・オストヴァルト,Wilhelm Ostwald,True,1909.0,168.0,male,1853.0,,Riga,Latvia,56.966035,24.106409,laureate,
+Q127234,アルバート・マイケルソン,Albert A. Michelson,True,1907.0,11.0,male,1852.0,,Strzelno,Poland,52.629444,18.17,laureate,
+Q127944,アーサー・コンプトン,Arthur H. Compton,True,1927.0,33.0,male,1892.0,,"Wooster, OH",USA,40.809194,-81.937194,laureate,
+Q128736,ジョン・ナッシュ,John F. Nash Jr.,True,1994.0,712.0,male,1928.0,,"Bluefield, WV",USA,37.262222,-81.218611,laureate,
+Q1287944,モーリス・プライス,Maurice Pryce,False,,,,,,,,,,bridge,2
+Q128904159,,Mònica Martínez Bravo,False,,,,,,,,,,bridge,2
+Q1309701,,Jean-Pierre Danthine,False,,,,,,,,,,bridge,2
+Q130975,ロバート・ミリカン,Robert A. Millikan,True,1923.0,28.0,male,1868.0,,"Morrison, IL",USA,41.807641,-89.961705,laureate,
+Q131112,ポール・クルーグマン,Paul Krugman,True,2008.0,834.0,male,1953.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q131721,ヨハネス・ファン・デル・ワールス,Johannes Diderik van der Waals,True,1910.0,15.0,male,1837.0,,Leiden,the Netherlands,52.160787,4.495746,laureate,
+Q131729,ローレンス・ブラッグ,Lawrence Bragg,True,1915.0,21.0,male,1890.0,,Adelaide,Australia,-34.92694,138.598792,laureate,
+Q132489,アマルティア・セン,Amartya Sen,True,1998.0,719.0,male,1933.0,,Santiniketan,India,23.68,87.68,laureate,
+Q1325,フリードリヒ・ハイエク,Friedrich von Hayek,True,1974.0,685.0,male,1899.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q132537,ロバート・オッペンハイマー,J. Robert Oppenheimer,False,,,,,,,,,,bridge,6
+Q133222,クリントン・デイヴィソン,Clinton Davisson,True,1937.0,44.0,male,1881.0,,"Bloomington, IL",USA,40.484167,-88.993611,laureate,
+Q133232,ガブリエル・リップマン,Gabriel Lippmann,True,1908.0,12.0,male,1845.0,,Hollerich,Luxembourg,49.604222,6.11188,laureate,
+Q133267,レフ・ランダウ,Lev Landau,True,1962.0,77.0,male,1908.0,,Baku,Azerbaijan,40.366656,49.835183,laureate,
+Q133747,ヘンリー・ブラッグ,William Bragg,True,1915.0,20.0,male,1862.0,,Wigton,United Kingdom,54.825544,-3.161231,laureate,
+Q133846,ジョージ・パジェット・トムソン,George Paget Thomson,True,1937.0,45.0,male,1892.0,,Cambridge,United Kingdom,52.194605,0.135092,laureate,
+Q134085,ジャン・ペラン,Jean Baptiste Perrin,True,1926.0,32.0,male,1870.0,,Lille,France,50.631944,3.0575,laureate,
+Q135154,ジョン・コーンフォース,John Cornforth,True,1975.0,247.0,male,1917.0,,Sydney,Australia,-33.854816,151.216461,laureate,
+Q1357688,シドニー・コールマン,Sidney Coleman,False,,,,,,,,,,bridge,2
+Q1359990,ポール・ミルグロム,Paul R. Milgrom,True,2020.0,995.0,male,1948.0,,"Detroit, MI",USA,42.331667,-83.0475,laureate,
+Q1361977,ジョン・ニューポート・ラングレー,John Newport Langley,False,,,,,,,,,,bridge,2
+Q1365270,ジョン・クラウザー,John Clauser,True,2022.0,1013.0,male,1942.0,,"Pasadena, CA",USA,34.150071,-118.142111,laureate,
+Q1373068,,Eugene Commins,False,,,,,,,,,,bridge,2
+Q1382109,ニコラス・ケンマー,Nicholas Kemmer,False,,,,,,,,,,bridge,2
+Q1383155,ジョン・Y・キャンベル,John Y. Campbell,False,,,,,,,,,,bridge,2
+Q1385071,ロバート・サーバー,Robert Serber,False,,,,,,,,,,bridge,2
+Q1386049,ラース・ハンセン,Lars Peter Hansen,True,2013.0,895.0,male,1952.0,,"Urbana, IL",USA,40.110863,-88.206265,laureate,
+Q1391854,坂田昌一,Shoichi Sakata,False,,,,,,,,,,bridge,3
+Q1413380,ジョン・ミュース,John Muth,False,,,,,,,,,,bridge,2
+Q1461050,サイモン・ジョンソン,Simon Johnson,True,2024.0,1045.0,male,1963.0,,Sheffield,United Kingdom,53.38168,-1.474057,laureate,
+Q1465941,,Michel Baranger,False,,,,,,,,,,bridge,2
+Q148109,スブラマニアン・チャンドラセカール,Subrahmanyan Chandrasekhar,True,1983.0,122.0,male,1910.0,,Lahore,Pakistan,31.53201,74.352919,laureate,
+Q14944451,,David Abramovich Kirzhnits,False,,,,,,,,,,bridge,2
+Q150989,フレデリック・ジョリオ＝キュリー,Frédéric Joliot,True,1935.0,193.0,male,1900.0,,Paris,France,48.860093,2.355954,laureate,
+Q15126316,,David Colander,False,,,,,,,,,,bridge,2
+Q15127124,イルウィン・ディーワート,Walter Erwin Diewert,False,,,,,,,,,,bridge,2
+Q151564,フレデリック・サンガー,Frederick Sanger,True,1958.0,222.0,male,1918.0,,Rendcombe,United Kingdom,51.785,-1.975,laureate,
+Q152452,グンナー・ミュルダール,Gunnar Myrdal,True,1974.0,684.0,male,1898.0,,Skattungbyn,Sweden,61.184779,14.851104,laureate,
+Q153194,エドワード・アップルトン,Edward V. Appleton,True,1947.0,52.0,male,1892.0,,Bradford,United Kingdom,53.794,-1.751,laureate,
+Q153201,ジョン・ロバート・シュリーファー,Robert Schrieffer,True,1972.0,96.0,male,1931.0,,"Oak Park, IL",USA,41.888333,-87.789444,laureate,
+Q153210,ジャック・シュタインバーガー,Jack Steinberger,True,1988.0,134.0,male,1921.0,,Bad Kissingen,Germany,50.198593,10.075495,laureate,
+Q153238,レオ・シラード,Leó Szilárd,False,,,,,,,,,,bridge,2
+Q153761,エリノア・オストロム,Elinor Ostrom,True,2009.0,846.0,female,1933.0,,"Los Angeles, CA",USA,34.062144,-118.225001,laureate,
+Q15433043,ムンジ・バウェンディ,Moungi Bawendi,True,2023.0,1029.0,male,1961.0,,Paris,France,48.860093,2.355954,laureate,
+Q155375,アーチボルド・ヒル,Archibald V. Hill,True,1922.0,311.0,male,1886.0,,Bristol,United Kingdom,51.455112,-2.584545,laureate,
+Q155525,セーサル・ミルスタイン,César Milstein,True,1984.0,431.0,male,1927.0,,Bahia Blanca,Argentina,-38.716667,-62.266667,laureate,
+Q1555719,グスタフ・カッセル,Gustav Cassel,False,,,,,,,,,,bridge,2
+Q155759,イーゴリ・タム,Igor Y. Tamm,True,1958.0,71.0,male,1895.0,,Vladivostok,Russia,43.116667,131.9,laureate,
+Q155773,小柴昌俊,Masatoshi Koshiba,True,2002.0,754.0,male,1926.0,,Toyohashi,Japan,34.769167,137.391528,laureate,
+Q155777,湯川秀樹,Hideki Yukawa,True,1949.0,54.0,male,1907.0,,Tokyo,Japan,35.680183,139.769373,laureate,
+Q155790,ユージン・ウィグナー,Eugene Wigner,True,1963.0,78.0,male,1902.0,,Budapest,Hungary,47.497799,19.038285,laureate,
+Q155794,ハンス・ベーテ,Hans Bethe,True,1967.0,88.0,male,1906.0,,Strasbourg,France,48.573361,7.752464,laureate,
+Q156286,ラッセル・ハルス,Russell A. Hulse,True,1993.0,143.0,male,1950.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q156480,ヒューゴ・テオレル,Hugo Theorell,True,1955.0,359.0,male,1903.0,,Linköping,Sweden,58.409418,15.625656,laureate,
+Q156492,ウィリアム・スタイン,William H. Stein,True,1972.0,243.0,male,1911.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q157242,アレクサンダー・トッド,Lord Todd,True,1957.0,221.0,male,1907.0,,Glasgow,Scotland,55.861111,-4.25,laureate,
+Q157245,マイケル・スペンス,A. Michael Spence,True,2001.0,745.0,male,1943.0,,"Montclair, NJ",USA,40.82593,-74.20903,laureate,
+Q157255,マートン・ミラー,Merton H. Miller,True,1990.0,705.0,male,1923.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q157262,レオニード・ハーヴィッツ,Leonid Hurwicz,True,2007.0,820.0,male,1917.0,,Moscow,Russia,55.741387,37.618892,laureate,
+Q157268,ロバート・ソロー,Robert M. Solow,True,1987.0,701.0,male,1924.0,,"Brooklyn, NY",USA,40.676379,-73.949819,laureate,
+Q157701,ヤロスラフ・ヘイロフスキー,Jaroslav Heyrovsky,True,1959.0,223.0,male,1890.0,,Prague,Czech Republic,50.07507,14.42989,laureate,
+Q15819517,,Hans Rau,False,,,,,,,,,,bridge,2
+Q15832878,,Ludwig Bewilogua,False,,,,,,,,,,bridge,2
+Q15899979,荘長恭,Chuang Changgong,False,,,,,,,,,,bridge,2
+Q15995526,,Patrick Thaddeus,False,,,,,,,,,,bridge,2
+Q160522,チャールズ・バークラ,Charles Glover Barkla,True,1917.0,22.0,male,1877.0,,Widnes,United Kingdom,53.363056,-2.728056,laureate,
+Q16193844,,David S. Scharfstein,False,,,,,,,,,,bridge,2
+Q162900,チャールズ・トムソン・リーズ・ウィルソン,C.T.R. Wilson,True,1927.0,34.0,male,1869.0,,Glencorse,Scotland,55.850833,-3.204167,laureate,
+Q163087,マイケル・ポランニー,Michael Polanyi,False,,,,,,,,,,bridge,2
+Q163415,ウィリアム・ショックレー,William B. Shockley,True,1956.0,65.0,male,1910.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q1635006,マイケル・クレーマー,Michael Kremer,True,2019.0,984.0,male,1964.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q1645453,ジョン・ランドール (物理学者),John Turton Randall,False,,,,,,,,,,bridge,2
+Q16499825,,Richard Holden,False,,,,,,,,,,bridge,2
+Q165969,イジドール・イザーク・ラービ,Isidor Isaac Rabi,True,1944.0,49.0,male,1898.0,,Rymanow,Poland,49.576432,21.867743,laureate,
+Q1673706,赤﨑勇,Isamu Akasaki,True,2014.0,906.0,male,1929.0,,Chiran,Japan,31.37825,130.441611,laureate,
+Q168362,ジョン・デスモンド・バナール,John Desmond Bernal,False,,,,,,,,,,bridge,4
+Q169330,オーエン・リチャードソン,Owen Willans Richardson,True,1928.0,35.0,male,1879.0,,Dewsbury,United Kingdom,53.683333,-1.633333,laureate,
+Q169366,カール・デイヴィッド・アンダーソン,Carl D. Anderson,True,1936.0,43.0,male,1905.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q169577,アーネスト・ローレンス,Ernest Lawrence,True,1939.0,47.0,male,1901.0,,"Canton, SD",USA,43.302222,-96.590833,laureate,
+Q1700920,ジョン・M・コステリッツ,J. Michael Kosterlitz,True,2016.0,930.0,male,1943.0,,Aberdeen,United Kingdom,57.148243,-2.092809,laureate,
+Q1701279,ジョン・オキーフ,John O'Keefe,True,2014.0,903.0,male,1939.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q170741,マンネ・シーグバーン,Manne Siegbahn,True,1924.0,29.0,male,1886.0,,Örebro,Sweden,59.266926,15.196522,laureate,
+Q172118,パーシー・ブリッジマン,Percy W. Bridgman,True,1946.0,51.0,male,1882.0,,"Cambridge, MA",USA,42.374024,-71.107306,laureate,
+Q172254,イリヤ・メチニコフ,Ilya Mechnikov,True,1908.0,301.0,male,1845.0,,Kharkiv,Ukraine,49.9925,36.231111,laureate,
+Q172466,スティーブン・チュー,Steven Chu,True,1997.0,152.0,male,1948.0,,"St. Louis, MO",USA,38.628133,-90.212222,laureate,
+Q172840,マレー・ゲルマン,Murray Gell-Mann,True,1969.0,90.0,male,1929.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q172844,ピョートル・カピッツァ,Pyotr Kapitsa,True,1978.0,110.0,male,1894.0,,Kronshtadt,Russia,59.990833,29.774722,laureate,
+Q172877,アーノ・ペンジアス,Arno Penzias,True,1978.0,111.0,male,1933.0,,Munich,Germany,48.134703,11.581995,laureate,
+Q173028,エミリオ・セグレ,Emilio Segrè,True,1959.0,72.0,male,1905.0,,Tivoli,Italy,41.959693,12.801692,laureate,
+Q173994,ジャン・ティロール,Jean Tirole,True,2014.0,915.0,male,1953.0,,Troyes,France,48.297161,4.074626,laureate,
+Q176643,ジェームズ・マーリーズ,James A. Mirrlees,True,1996.0,715.0,male,1936.0,,Minnigaff,Scotland,54.966944,-4.483056,laureate,
+Q177681,トーマス・ハント・モーガン,Thomas H. Morgan,True,1933.0,325.0,male,1866.0,,"Lexington, KY",USA,38.029722,-84.494722,laureate,
+Q178103,セシル・パウエル,Cecil Powell,True,1950.0,55.0,male,1903.0,,Tonbridge,United Kingdom,51.188953,0.273588,laureate,
+Q178344,ルイス・ウォルター・アルヴァレズ,Luis Alvarez,True,1968.0,89.0,male,1911.0,,"San Francisco, CA",USA,37.774498,-122.429706,laureate,
+Q179282,スティーヴン・ワインバーグ,Steven Weinberg,True,1979.0,115.0,male,1933.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q179493,ベルティル・オリーン,Bertil Ohlin,True,1977.0,689.0,male,1899.0,,Klippan,Sweden,56.134611,13.1474,laureate,
+Q179777,ハロルド・ユーリー,Harold C. Urey,True,1934.0,192.0,male,1893.0,,"Walkerton, IN",USA,41.463889,-86.484389,laureate,
+Q181363,ブライアン・ジョゼフソン,Brian D. Josephson,True,1973.0,99.0,male,1940.0,,Cardiff,United Kingdom,51.484043,-3.169346,laureate,
+Q181369,楊振寧,Chen Ning Yang,True,1957.0,68.0,male,1922.0,,"Hofei, Anhwei",China,31.822809,117.221802,laureate,
+Q181529,ハーバート・サイモン,Herbert Simon,True,1978.0,691.0,male,1916.0,,"Milwaukee, WI",USA,43.05,-87.95,laureate,
+Q1819421,レオニード・ケルディシュ,Leonid Keldysh,False,,,,,,,,,,bridge,2
+Q18206849,,Ravi Kanbur,False,,,,,,,,,,bridge,3
+Q183181,ヤン・ティンバーゲン,Jan Tinbergen,True,1969.0,678.0,male,1903.0,,the Hague,the Netherlands,52.070359,4.300254,laureate,
+Q183270,エドワード・ミルズ・パーセル,E. M. Purcell,True,1952.0,59.0,male,1912.0,,"Taylorville, IL",USA,39.540833,-89.288056,laureate,
+Q183631,アーネスト・ウォルトン,Ernest T.S. Walton,True,1951.0,57.0,male,1903.0,,Dungarvan,Ireland,52.0845,-7.639694,laureate,
+Q183655,オーウェン・チェンバレン,Owen Chamberlain,True,1959.0,73.0,male,1920.0,,"San Francisco, CA",USA,37.774498,-122.429706,laureate,
+Q183679,李政道,Tsung-Dao Lee,True,1957.0,69.0,male,1926.0,,Shanghai,China,31.23441,121.490343,laureate,
+Q184286,アーヴィング・ラングミュア,Irving Langmuir,True,1932.0,191.0,male,1881.0,,"Brooklyn, NY",USA,40.676379,-73.949819,laureate,
+Q18430,ジョセフ・E・スティグリッツ,Joseph E. Stiglitz,True,2001.0,746.0,male,1943.0,,"Gary, IN",USA,41.580833,-87.345556,laureate,
+Q184499,パトリック・ブラケット,Patrick M.S. Blackett,True,1948.0,53.0,male,1897.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q184563,朝永振一郎,Sin-Itiro Tomonaga,True,1965.0,84.0,male,1906.0,,Kyoto,Japan,35.017709,135.761432,laureate,
+Q184566,チャールズ・タウンズ,Charles H. Townes,True,1964.0,81.0,male,1915.0,,"Greenville, SC",USA,34.844444,-82.385556,laureate,
+Q184571,ポリカプ・クッシュ,Polykarp Kusch,True,1955.0,64.0,male,1911.0,,Blankenburg,Germany,51.816521,10.976386,laureate,
+Q184577,ウォルター・ブラッテン,Walter H. Brattain,True,1956.0,67.0,male,1902.0,,Amoy,China,24.479722,118.081944,laureate,
+Q184592,ヘーラルト・トホーフト,Gerardus 't Hooft,True,1999.0,158.0,male,1946.0,,Den Helder,the Netherlands,52.957977,4.760279,laureate,
+Q184659,モーリス・ウィルキンス,Maurice Wilkins,True,1962.0,374.0,male,1916.0,,Pongaroa,New Zealand,-40.544518,176.190327,laureate,
+Q185871,ダグラス・W・ダイアモンド,Douglas Diamond,True,2022.0,1022.0,male,1953.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q186391,テオドール・スヴェドベリ,The Svedberg,True,1926.0,183.0,male,1884.0,,Fleräng,Sweden,,,laureate,
+Q186465,ジュリアン・シュウィンガー,Julian Schwinger,True,1965.0,85.0,male,1918.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q186497,ウィリス・ラム,Willis E. Lamb,True,1955.0,63.0,male,1913.0,,"Los Angeles, CA",USA,34.062144,-118.225001,laureate,
+Q187224,ピエール＝ジル・ド・ジェンヌ,Pierre-Gilles de Gennes,True,1991.0,141.0,male,1932.0,,Paris,France,48.860093,2.355954,laureate,
+Q187822,ジェローム・アイザック・フリードマン,Jerome I. Friedman,True,1990.0,138.0,male,1930.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q188113,ロナルド・コース,Ronald H. Coase,True,1991.0,707.0,male,1910.0,,Willesden,United Kingdom,51.546667,-0.229444,laureate,
+Q188120,南部陽一郎,Yoichiro Nambu,True,2008.0,826.0,male,1921.0,,Tokyo,Japan,35.680183,139.769373,laureate,
+Q188128,アレクセイ・アブリコソフ,Alexei Abrikosov,True,2003.0,766.0,male,1928.0,,Moscow,Russia,55.741387,37.618892,laureate,
+Q1885953,,Maitreesh Ghatak,False,,,,,,,,,,bridge,2
+Q189465,セオドア・リチャーズ,Theodore W. Richards,True,1914.0,175.0,male,1868.0,,"Germantown, PA",USA,40.043611,-75.181944,laureate,
+Q189485,ネヴィル・モット,Sir Nevill F. Mott,True,1977.0,108.0,male,1905.0,,Leeds,United Kingdom,53.7975,-1.543611,laureate,
+Q189741,メルヴィン・シュワーツ,Melvin Schwartz,True,1988.0,133.0,male,1932.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q189987,ニコラス・ブルームバーゲン,Nicolaas Bloembergen,True,1981.0,118.0,male,1920.0,,Dordrecht,the Netherlands,51.813496,4.689689,laureate,
+Q19009,エドウィン・マクミラン,Edwin M. McMillan,True,1951.0,212.0,male,1907.0,,"Redondo Beach, CA",USA,33.856389,-118.376944,laureate,
+Q190486,ウィラード・リビー,Willard F. Libby,True,1960.0,224.0,male,1908.0,,"Grand Valley, CO",USA,,,laureate,
+Q190495,ヘンリー・ケンドール,Henry W. Kendall,True,1990.0,139.0,male,1926.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q190503,アーサー・ショーロー,Arthur L. Schawlow,True,1981.0,119.0,male,1921.0,,"Mount Vernon, NY",USA,40.914167,-73.830556,laureate,
+Q190626,アーロン・クルーグ,Aaron Klug,True,1982.0,259.0,male,1926.0,,Zelvas,Lithuania,53.148256,24.816515,laureate,
+Q190697,クロード・コーエン＝タヌージ,Claude Cohen-Tannoudji,True,1997.0,153.0,male,1933.0,,Constantine,Algeria,36.357624,6.638807,laureate,
+Q190745,レオ・ジェームス・レインウォーター,James Rainwater,True,1975.0,104.0,male,1917.0,,"Council, ID",USA,44.73,-116.436111,laureate,
+Q190766,マーティン・ライル,Martin Ryle,True,1974.0,100.0,male,1918.0,,Brighton,United Kingdom,50.82442,-0.143821,laureate,
+Q190770,フィリップ・アンダーソン,Philip W. Anderson,True,1977.0,107.0,male,1923.0,,"Indianapolis, IN",USA,39.768611,-86.158056,laureate,
+Q191020,ゲーリー・ベッカー,Gary Becker,True,1992.0,708.0,male,1930.0,,"Pottsville, PA",USA,40.685,-76.203056,laureate,
+Q192106,バートン・リヒター,Burton Richter,True,1976.0,105.0,male,1931.0,,"Brooklyn, NY",USA,40.676379,-73.949819,laureate,
+Q192112,ピーター・ヒッグス,Peter Higgs,True,2013.0,888.0,male,1929.0,,Newcastle upon Tyne,United Kingdom,54.973846,-1.613157,laureate,
+Q192566,エドムンド・フェルプス,Edmund S. Phelps,True,2006.0,807.0,male,1933.0,,"Evanston, IL",USA,42.045791,-87.686963,laureate,
+Q192577,サイモン・クズネッツ,Simon Kuznets,True,1971.0,680.0,male,1901.0,,Pinsk,Belarus,52.115278,26.103056,laureate,
+Q192592,ケネス・アロー,Kenneth J. Arrow,True,1972.0,682.0,male,1921.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q192685,ジョゼフ・テイラー,Joseph H. Taylor Jr.,True,1993.0,144.0,male,1941.0,,"Philadelphia, PA",USA,39.957132,-75.174342,laureate,
+Q1927021,,Michael Bordo,False,,,,,,,,,,bridge,2
+Q192703,イリヤ・フランク,Il´ja M. Frank,True,1958.0,721.0,male,1908.0,,St. Petersburg,Russia,59.956651,30.333547,laureate,
+Q192715,サミュエル・ティン,Samuel C.C. Ting,True,1976.0,106.0,male,1936.0,,"Ann Arbor, MI",USA,42.281061,-83.745758,laureate,
+Q193503,ケネス・ウィルソン,Kenneth G. Wilson,True,1982.0,121.0,male,1936.0,,"Waltham, MA",USA,42.380556,-71.235,laureate,
+Q193655,ジョン・ヴァン・ヴレック,John H. Van Vleck,True,1977.0,109.0,male,1899.0,,"Middletown, CT",USA,41.562222,-72.651111,laureate,
+Q193803,ロジャー・ペンローズ,Roger Penrose,True,2020.0,988.0,male,1931.0,,Colchester,United Kingdom,51.888611,0.903611,laureate,
+Q194646,ルイ・ブラス,Louis Brus,True,2023.0,1030.0,male,1943.0,,"Cleveland, OH",USA,41.496386,-81.710675,laureate,
+Q19520018,ジェームズ・A・ロビンソン,James A. Robinson,True,2024.0,1046.0,male,1960.0,,,,,,laureate,
+Q19879866,,H. Gregg Lewis,False,,,,,,,,,,bridge,2
+Q20015764,,Felisa Martín Bravo,False,,,,,,,,,,bridge,2
+Q201452,ブライアン・P・シュミット,Brian P. Schmidt,True,2011.0,865.0,male,1967.0,,"Missoula, MT",USA,46.870106,-113.99527,laureate,
+Q201853,デビッド・リー,David M. Lee,True,1996.0,149.0,male,1931.0,,"Rye, NY",USA,40.98082,-73.684296,laureate,
+Q202149,マルティヌス・フェルトマン,Martinus J.G. Veltman,True,1999.0,159.0,male,1931.0,,Waalwijk,the Netherlands,51.683333,5.066667,laureate,
+Q202152,アンドリュー・ファイアー,Andrew Z. Fire,True,2006.0,802.0,male,1959.0,,"Stanford, CA",USA,37.424734,-122.163858,laureate,
+Q202164,小林誠,Makoto Kobayashi,True,2008.0,827.0,male,1944.0,,Nagoya,Japan,35.180679,136.918749,laureate,
+Q202168,益川敏英,Toshihide Maskawa,True,2008.0,828.0,male,1940.0,,Nagoya,Japan,35.180679,136.918749,laureate,
+Q202631,ジョン・ホイーラー,John Archibald Wheeler,False,,,,,,,,,,bridge,3
+Q204078,アンガス・ディートン,Angus Deaton,True,2015.0,926.0,male,1945.0,,Edinburgh,Scotland,55.955709,-3.207405,laureate,
+Q204600,ウォルター・ハース,Norman Haworth,True,1937.0,196.0,male,1883.0,,Chorley,United Kingdom,53.653056,-2.631944,laureate,
+Q205353,ジェームズ・M・ブキャナン,James M. Buchanan Jr.,True,1986.0,700.0,male,1919.0,,"Murfreesboro, TN",USA,35.846111,-86.391944,laureate,
+Q205667,サルバドール・エドワード・ルリア,Salvador E. Luria,True,1969.0,393.0,male,1912.0,,Turin,Italy,45.071277,7.685561,laureate,
+Q205850,フランコ・モディリアーニ,Franco Modigliani,True,1985.0,699.0,male,1918.0,,Rome,Italy,41.902288,12.506464,laureate,
+Q206379,カール・ワイマン,Carl Wieman,True,2001.0,740.0,male,1951.0,,"Corvallis, OR",USA,44.564568,-123.262047,laureate,
+Q206405,ダグラス・D・オシェロフ,Douglas D. Osheroff,True,1996.0,150.0,male,1945.0,,"Aberdeen, WA",USA,46.975372,-123.81572,laureate,
+Q206460,トーマス・シェリング,Thomas C. Schelling,True,2005.0,800.0,male,1921.0,,"Oakland, CA",USA,37.8,-122.25,laureate,
+Q206499,ヴァル・フィッチ,Val Fitch,True,1980.0,117.0,male,1923.0,,"Merriman, NE",USA,42.919723,-101.700703,laureate,
+Q207719,マーティン・エヴァンズ,Sir Martin J. Evans,True,2007.0,812.0,male,1941.0,,Stroud,United Kingdom,51.745422,-2.219861,laureate,
+Q208858,ギルバート・ルイス,Gilbert N. Lewis,False,,,,,,,,,,bridge,2
+Q210960,ジェラール・ドブルー,Gerard Debreu,True,1983.0,697.0,male,1921.0,,Calais,France,50.951555,1.85851,laureate,
+Q211097,フィン・キドランド,Finn E. Kydland,True,2004.0,786.0,male,1943.0,,Gjesdal,Norway,58.781939,6.008611,laureate,
+Q21165707,,Colin Bernard Reese,False,,,,,,,,,,bridge,2
+Q211776,ジェームズ・トービン,James Tobin,True,1981.0,695.0,male,1918.0,,"Champaign, IL",USA,40.112778,-88.261111,laureate,
+Q211787,ジュール・ボルデ,Jules Bordet,True,1919.0,309.0,male,1870.0,,Soignies,Belgium,50.846558,4.351697,laureate,
+Q213504,チャールズ・シェリントン,Sir Charles Sherrington,True,1932.0,323.0,male,1857.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q21531590,ウィリアム・スマイス,William Ralph Smythe,False,,,,,,,,,,bridge,2
+Q215574,マリオ・カペッキ,Mario R. Capecchi,True,2007.0,811.0,male,1937.0,,Verona,Italy,45.438496,10.992412,laureate,
+Q2156948,ロバート・ホール,Robert E. Hall,True,2026.0,1069.0,male,1943.0,,"Palo Alto, CA",USA,37.444328,-122.159843,laureate,
+Q216324,ヨハネス・フィビゲル,Johannes Fibiger,True,1926.0,316.0,male,1867.0,,Silkeborg,Denmark,56.166667,9.55,laureate,
+Q2164635,ローマン・ジャッキウ,Roman Jackiw,False,,,,,,,,,,bridge,2
+Q217486,ウォルター・ギルバート,Walter Gilbert,True,1980.0,255.0,male,1932.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q219718,ジョージ・エミール・パラーデ,George E. Palade,True,1974.0,405.0,male,1912.0,,Iasi,Romania,47.156108,27.601732,laureate,
+Q219721,ロバート・マンデル,Robert Mundell,True,1999.0,720.0,male,1932.0,,"Kingston, ON",Canada,44.233333,-76.5,laureate,
+Q219733,リチャード・ストーン,Richard Stone,True,1984.0,698.0,male,1913.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q222541,ジョージ・アカロフ,George A. Akerlof,True,2001.0,744.0,male,1940.0,,"New Haven, CT",USA,41.307802,-72.932531,laureate,
+Q230612,エドワード・アダルバート・ドイジー,Edward A. Doisy,True,1943.0,336.0,male,1893.0,,"Hume, IL",USA,39.796694,-87.868611,laureate,
+Q231402,ジャック・モノー,Jacques Monod,True,1965.0,382.0,male,1910.0,,Paris,France,48.860093,2.355954,laureate,
+Q232062,オリバー・ウィリアムソン,Oliver E. Williamson,True,2009.0,847.0,male,1932.0,,"Superior, WI",USA,46.720776,-92.10408,laureate,
+Q232295,ジョン・ケンドルー,John C. Kendrew,True,1962.0,227.0,male,1917.0,,Oxford,United Kingdom,51.753363,-1.260979,laureate,
+Q232302,アブラム・ハーシュコ,Avram Hershko,True,2004.0,780.0,male,1937.0,,Karcag,Hungary,47.315474,20.918238,laureate,
+Q232949,ロジャー・マイヤーソン,Roger B. Myerson,True,2007.0,822.0,male,1951.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q233026,ウィルヘルム・ティセリウス,Arne Tiselius,True,1948.0,208.0,male,1902.0,,Stockholm,Sweden,59.325371,18.070794,laureate,
+Q233051,エリック・マスキン,Eric S. Maskin,True,2007.0,821.0,male,1950.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q233205,アーロン・チカノーバー,Aaron Ciechanover,True,2004.0,779.0,male,1947.0,,Haifa,Israel,32.794421,34.99034,laureate,
+Q233943,アルベルト・クラウデ,Albert Claude,True,1974.0,403.0,male,1898.0,,Longlier,Belgium,,,laureate,
+Q233957,セベロ・オチョア,Severo Ochoa,True,1959.0,367.0,male,1905.0,,Luarca,Spain,43.542136,-6.535927,laureate,
+Q233976,フレデリック・ホプキンズ,Sir Frederick Hopkins,True,1929.0,320.0,male,1861.0,,Eastbourne,United Kingdom,50.766389,0.286111,laureate,
+Q233985,ルイ・ルロワール,Luis Leloir,True,1970.0,239.0,male,1906.0,,Paris,France,48.860093,2.355954,laureate,
+Q234463,シドニー・ブレナー,Sydney Brenner,True,2002.0,750.0,male,1927.0,,Germiston,South Africa,-26.2348,28.1766,laureate,
+Q234590,クリスチャン・ド・デューブ,Christian de Duve,True,1974.0,404.0,male,1917.0,,Thames Ditton,United Kingdom,51.394806,-0.341306,laureate,
+Q234949,デビッド・ボルティモア,David Baltimore,True,1975.0,406.0,male,1938.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q235834,ロナルド・ノーリッシュ,Ronald G.W. Norrish,True,1967.0,234.0,male,1897.0,,Cambridge,United Kingdom,52.194605,0.135092,laureate,
+Q237160,バーナード・ウッセイ,Bernardo Houssay,True,1947.0,345.0,male,1887.0,,Buenos Aires,Argentina,-34.603443,-58.396729,laureate,
+Q237821,ロバート・フォーゲル,Robert W. Fogel,True,1993.0,709.0,male,1927.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q23883699,,Michael C. Lovell,False,,,,,,,,,,bridge,3
+Q239067,ルドルフ・マーカス,Rudolph A. Marcus,True,1992.0,277.0,male,1923.0,,Montreal,Canada,45.502786,-73.569058,laureate,
+Q240448,アルメン・アルキアン,Armen Alchian,False,,,,,,,,,,bridge,2
+Q24204010,,Paul Weiss,False,,,,,,,,,,bridge,2
+Q243196,ダドリー・ハーシュバック,Dudley R. Herschbach,True,1986.0,264.0,male,1932.0,,"San José, CA",USA,37.336189,-121.890579,laureate,
+Q243532,ジョセフ・アーランガー,Joseph Erlanger,True,1944.0,337.0,male,1874.0,,"San Francisco, CA",USA,37.774498,-122.429706,laureate,
+Q243534,ジョージ・スティグラー,George J. Stigler,True,1982.0,696.0,male,1911.0,,"Renton, WA",USA,47.479917,-122.203444,laureate,
+Q243536,ハワード・マーティン・テミン,Howard M. Temin,True,1975.0,408.0,male,1934.0,,"Philadelphia, PA",USA,39.957132,-75.174342,laureate,
+Q244739,ロイド・シャープレー,Lloyd S. Shapley,True,2012.0,883.0,male,1923.0,,"Cambridge, MA",USA,42.374024,-71.107306,laureate,
+Q24565948,フィリップ・H・ディビグ,Philip Dybvig,True,2022.0,1023.0,male,1955.0,,"Gainesville, FL",USA,29.651968,-82.324982,laureate,
+Q251524,オスカル・クライン,Oskar Klein,False,,,,,,,,,,bridge,2
+Q25320,ポール・ランジュバン,Paul Langevin,False,,,,,,,,,,bridge,6
+Q256745,デール・ジョルゲンソン,Dale W. Jorgenson,False,,,,,,,,,,bridge,2
+Q2580131,ウィリアム・ニーレンバーグ,William Nierenberg,False,,,,,,,,,,bridge,2
+Q2631780,ウィリアム・ヘンリー・パーキン・ジュニア,William Henry Perkin,False,,,,,,,,,,bridge,3
+Q26321,エリザベス・H・ブラックバーン,Elizabeth H. Blackburn,True,2009.0,835.0,female,1948.0,,"Hobart, Tasmania",Australia,-42.882746,147.326068,laureate,
+Q26322,キャロル・W・グライダー,Carol W. Greider,True,2009.0,836.0,female,1961.0,,"San Diego, CA",USA,32.7305,-117.166696,laureate,
+Q263725,ジャネット・イエレン,Janet Yellen,False,,,,,,,,,,bridge,2
+Q271532,ジョン・サルストン,John E. Sulston,True,2002.0,752.0,male,1942.0,,Fulmer,United Kingdom,51.561,-0.558,laureate,
+Q271766,ジェラルド・モーリス・エデルマン,Gerald M. Edelman,True,1972.0,398.0,male,1929.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q272508,ハリー・マーコウィッツ,Harry M. Markowitz,True,1990.0,704.0,male,1927.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q272510,ジョン・ハーサニ,John C. Harsanyi,True,1994.0,711.0,male,1920.0,,Budapest,Hungary,47.497799,19.038285,laureate,
+Q273201,ハーバート・ガッサー,Herbert S. Gasser,True,1944.0,338.0,male,1888.0,,"Platteville, WI",USA,42.736944,-90.4775,laureate,
+Q273223,ジョン・C・エックルス,Sir John Eccles,True,1963.0,375.0,male,1903.0,,Melbourne,Australia,-37.797306,144.929422,laureate,
+Q273279,ロアルド・ホフマン,Roald Hoffmann,True,1981.0,258.0,male,1937.0,,Zloczov,Ukraine,49.809226,24.901322,laureate,
+Q274111,ウィリアム・フォーサイス・シャープ,William F. Sharpe,True,1990.0,706.0,male,1934.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q274123,エドワード・ルイス,Edward B. Lewis,True,1995.0,452.0,male,1918.0,,"Wilkes-Barre, PA",USA,41.244444,-75.878056,laureate,
+Q28189,アブダス・サラム,Abdus Salam,True,1979.0,114.0,male,1926.0,,Jhang Maghiāna,Pakistan,31.268056,72.318056,laureate,
+Q284336,デニス・シアマ,Dennis W. Sciama,False,,,,,,,,,,bridge,2
+Q28542,アルヴィン・ロス,Alvin E. Roth,True,2012.0,882.0,male,1951.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q287542,ロバート・マートン,Robert C. Merton,True,1997.0,717.0,male,1944.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q28935564,,Lawrence O. Brockway,False,,,,,,,,,,bridge,2
+Q289727,レオニード・マンデルスタム,Leonid Mandelstam,False,,,,,,,,,,bridge,2
+Q28976188,ジョン・M・マーティニス,John M. Martinis,True,2025.0,1052.0,male,1958.0,,,,,,laureate,
+Q2899100,ジョエル・モキイア,Joel Mokyr,True,2025.0,1058.0,male,1946.0,,Leiden,the Netherlands,52.160787,4.495746,laureate,
+Q295647,マイロン・ショールズ,Myron Scholes,True,1997.0,718.0,male,1941.0,,"Timmins, ON",Canada,48.474519,-81.33346,laureate,
+Q295653,ロバート・エングル,Robert F. Engle III,True,2003.0,771.0,male,1942.0,,"Syracuse, NY",USA,43.048122,-76.147423,laureate,
+Q295659,ロバート・ホロビッツ,H. Robert Horvitz,True,2002.0,751.0,male,1947.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q295673,ウィリアム・ヴィックリー,William Vickrey,True,1996.0,716.0,male,1914.0,,"Victoria, BC",Canada,48.428366,-123.364544,laureate,
+Q295678,アーサー・コーンバーグ,Arthur Kornberg,True,1959.0,368.0,male,1918.0,,"Brooklyn, NY",USA,40.676379,-73.949819,laureate,
+Q295691,ハロルド・ヴァーマス,Harold E. Varmus,True,1989.0,441.0,male,1939.0,,"Oceanside, NY",USA,40.638714,-73.640129,laureate,
+Q295696,スネ・ベリストローム,Sune K. Bergström,True,1982.0,425.0,male,1916.0,,Stockholm,Sweden,59.325371,18.070794,laureate,
+Q295700,ロドニー・ロバート・ポーター,Rodney R. Porter,True,1972.0,399.0,male,1917.0,,Newton-le-Willows,United Kingdom,53.45,-2.633056,laureate,
+Q29570145,,Laura Veldkamp,False,,,,,,,,,,bridge,2
+Q29570220,銭楠筠,Nancy Qian,False,,,,,,,,,,bridge,3
+Q29571126,,Aimee Chin,False,,,,,,,,,,bridge,2
+Q295717,バーノン・スミス,Vernon L. Smith,True,2002.0,760.0,male,1927.0,,"Wichita, KS",USA,37.692236,-97.337545,laureate,
+Q295761,ローレンス・クライン,Lawrence R. Klein,True,1980.0,694.0,male,1920.0,,"Omaha, NE",USA,41.258611,-95.9375,laureate,
+Q29576157,,Dietrich Prinz,False,,,,,,,,,,bridge,2
+Q295768,ベンクト・サミュエルソン,Bengt I. Samuelsson,True,1982.0,426.0,male,1934.0,,Halmstad,Sweden,56.673985,12.857483,laureate,
+Q295999,フェリド・ムラド,Ferid Murad,True,1998.0,460.0,male,1936.0,,"Whiting, IN",USA,41.676111,-87.490611,laureate,
+Q30069075,,Joseph Farrell,False,,,,,,,,,,bridge,2
+Q30069222,,Edi Karni,False,,,,,,,,,,bridge,2
+Q30071489,,Enrico C. Perotti,False,,,,,,,,,,bridge,2
+Q30071717,,Jesús Gonzalo,False,,,,,,,,,,bridge,2
+Q30075153,,Jasmina Arifovic,False,,,,,,,,,,bridge,3
+Q30223747,,Bo Honoré,False,,,,,,,,,,bridge,2
+Q305781,アバ・ラーナー,Abba P. Lerner,False,,,,,,,,,,bridge,2
+Q309816,リチャード・ロバーツ,Richard J. Roberts,True,1993.0,448.0,male,1943.0,,Derby,United Kingdom,52.921667,-1.476667,laureate,
+Q310487,ジョージ・ヒッチングス,George H. Hitchings,True,1988.0,439.0,male,1905.0,,"Hoquiam, WA",USA,46.980278,-123.885556,laureate,
+Q311358,J・マイケル・ビショップ,J. Michael Bishop,True,1989.0,440.0,male,1936.0,,"York, PA",USA,39.930149,-76.691902,laureate,
+Q312560,ダニエル・マクファデン,Daniel L. McFadden,True,2000.0,733.0,male,1937.0,,"Raleigh, NC",USA,35.780399,-78.639099,laureate,
+Q312561,ジェームズ・ヘックマン,James J. Heckman,True,2000.0,732.0,male,1944.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q312575,クライヴ・グレンジャー,Clive W.J. Granger,True,2003.0,772.0,male,1934.0,,Swansea,United Kingdom,51.616667,-3.95,laureate,
+Q312585,エドワード・プレスコット,Edward C. Prescott,True,2004.0,787.0,male,1940.0,,"Glens Falls, NY",USA,43.312222,-73.648333,laureate,
+Q312977,フィリップ・シャープ,Phillip A. Sharp,True,1993.0,449.0,male,1944.0,,"Falmouth, KY",USA,38.676739,-84.33046,laureate,
+Q3169751,ジャン＝ピエール・ソヴァージュ,Jean-Pierre Sauvage,True,2016.0,931.0,male,1944.0,,Paris,France,48.860093,2.355954,laureate,
+Q320578,アビジット・バナジー,Abhijit Banerjee,True,2019.0,982.0,male,1961.0,,Mumbai,India,19.075833,72.8775,laureate,
+Q323320,キップ・ソーン,Kip S. Thorne,True,2017.0,943.0,male,1940.0,,"Logan, UT",USA,41.731346,-111.834862,laureate,
+Q324968,セルゲイ・ヴァヴィロフ,Sergey Vavilov,False,,,,,,,,,,bridge,2
+Q3306233,,Charles Drummond Ellis,False,,,,,,,,,,bridge,2
+Q331067,アブラム・ヨッフェ,Abram Ioffe,False,,,,,,,,,,bridge,4
+Q338151,ロバート・シラー,Robert J. Shiller,True,2013.0,896.0,male,1946.0,,"Detroit, MI",USA,42.331667,-83.0475,laureate,
+Q3384634,,Pierre Daure,False,,,,,,,,,,bridge,2
+Q35149,ヴィルヘルム・レントゲン,Wilhelm Conrad Röntgen,True,1901.0,1.0,male,1845.0,,Remscheid,Germany,51.178742,7.189696,laureate,
+Q353915,デイヴィッド・フリードマン,David D. Friedman,False,,,,,,,,,,bridge,3
+Q354897,ベント・ホルムストローム,Bengt Holmström,True,2016.0,936.0,male,1949.0,,Helsinki,Finland,60.167874,24.958234,laureate,
+Q355223,フランク・ナイト,Frank Knight,False,,,,,,,,,,bridge,2
+Q35703,ガートルード・エリオン,Gertrude B. Elion,True,1988.0,438.0,female,1918.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q359317,ユージン・ファーマ,Eugene F. Fama,True,2013.0,894.0,male,1939.0,,"Boston, MA",USA,42.36042,-71.05681,laureate,
+Q366471,ヤーコフ・ゼルドビッチ,Yakov Zeldovich,False,,,,,,,,,,bridge,2
+Q368982,コスタス・アザリアディス,Costas Azariadis,False,,,,,,,,,,bridge,2
+Q37193,ロベルト・コッホ,Robert Koch,True,1905.0,297.0,male,1843.0,,Clausthal-Zellerfeld,Germany,51.805,10.335556,laureate,
+Q37463,ピエール・キュリー,Pierre Curie,True,1903.0,5.0,male,1859.0,,Paris,France,48.860093,2.355954,laureate,
+Q376243,ジェームズ・フレイザー・ストッダート,Sir J. Fraser Stoddart,True,2016.0,932.0,male,1942.0,,Edinburgh,United Kingdom,55.955709,-3.207405,laureate,
+Q376364,フィリップ・アギオン,Philippe Aghion,True,2025.0,1059.0,male,1956.0,,Paris,France,48.860093,2.355954,laureate,
+Q376617,ジェフリー・チュー,Geoffrey Chew,False,,,,,,,,,,bridge,2
+Q376909,ウィリアム・H・プレス,William H. Press,False,,,,,,,,,,bridge,2
+Q377265,ロバート・バトラー・ウィルソン,Robert B. Wilson,True,2020.0,996.0,male,1937.0,,"Geneva, NE",USA,40.526389,-97.601944,laureate,
+Q3814528,デイヴィッド・ベイカー,David Baker,True,2024.0,1039.0,male,1962.0,,"Seattle, WA",USA,47.611072,-122.355118,laureate,
+Q381692,マイケル・ディーン・ウッドフォード,Michael Woodford,True,2026.0,1070.0,male,1955.0,,"Chicopee, MA",USA,42.148611,-72.608333,laureate,
+Q39246,リチャード・P・ファインマン,Richard P. Feynman,True,1965.0,86.0,male,1918.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q40041223,,William N. Parker,False,,,,,,,,,,bridge,2
+Q40262,デイビッド・グロス,David J. Gross,True,2004.0,776.0,male,1941.0,,"Washington, D.C.",USA,38.899065,-77.036523,laureate,
+Q4058203,,Mark Azbel,False,,,,,,,,,,bridge,2
+Q4073448,オーリー・アッシェンフェルター,Orley Ashenfelter,False,,,,,,,,,,bridge,2
+Q40904,ヴェルナー・ハイゼンベルク,Werner Heisenberg,True,1932.0,38.0,male,1901.0,,Würzburg,Germany,49.791282,9.953253,laureate,
+Q41269,アンリ・ベクレル,Henri Becquerel,True,1903.0,4.0,male,1852.0,,Paris,France,48.860093,2.355954,laureate,
+Q4130954,,Georgy Gabrichevsky,False,,,,,,,,,,bridge,3
+Q41688,ヘンドリック・ローレンツ,Hendrik A. Lorentz,True,1902.0,2.0,male,1853.0,,Arnhem,the Netherlands,51.984257,5.910857,laureate,
+Q41796534,,Stanley W. Black,False,,,,,,,,,,bridge,2
+Q41800120,,Adam B. Ashcraft,False,,,,,,,,,,bridge,2
+Q41801446,,Marco Ottaviani,False,,,,,,,,,,bridge,2
+Q41803392,,Leonardo Felli,False,,,,,,,,,,bridge,2
+Q41804206,,Eric P. Bettinger,False,,,,,,,,,,bridge,2
+Q41804486,,Asim Ijaz Khwaja,False,,,,,,,,,,bridge,3
+Q41804740,,Jonathan Guryan,False,,,,,,,,,,bridge,2
+Q41804959,,Steven Tadelis,False,,,,,,,,,,bridge,2
+Q41805013,,Max Gillman,False,,,,,,,,,,bridge,2
+Q41805441,,Erzo G.J. Luttmer,False,,,,,,,,,,bridge,2
+Q432890,オリバー・ハート,Oliver Hart,True,2016.0,935.0,male,1948.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q434509,エスター・デュフロ,Esther Duflo,True,2019.0,983.0,female,1972.0,,Paris,France,48.860093,2.355954,laureate,
+Q43917,エドゥアルト・ブフナー,Eduard Buchner,True,1907.0,166.0,male,1860.0,,Munich,Germany,48.134703,11.581995,laureate,
+Q439687,ロバート・バロー,Robert Barro,False,,,,,,,,,,bridge,2
+Q44061,ワシリー・レオンチェフ,Wassily Leontief,True,1973.0,683.0,male,1906.0,,St. Petersburg,Russia,59.956651,30.333547,laureate,
+Q441154,ビクター・ウェイスコプフ,Victor Weisskopf,False,,,,,,,,,,bridge,3
+Q442225,北里柴三郎,Kitasato Shibasaburō,False,,,,,,,,,,bridge,2
+Q44286,ルドルフ・メスバウアー,Rudolf Mössbauer,True,1961.0,76.0,male,1929.0,,Munich,Germany,48.134703,11.581995,laureate,
+Q445781,,Wiktor Kemula,False,,,,,,,,,,bridge,2
+Q451199,,Henry DeWolf Smyth,False,,,,,,,,,,bridge,2
+Q451225,ヘンリク・アンソニー・クラマース,Hans Kramers,False,,,,,,,,,,bridge,2
+Q4517,ベルンハルト・カッツ,Sir Bernard Katz,True,1970.0,394.0,male,1911.0,,Leipzig,Germany,51.339522,12.384015,laureate,
+Q451770,ダグラス・ハートリー,Douglas Hartree,False,,,,,,,,,,bridge,2
+Q453557,ブルーノ・ポンテコルヴォ,Bruno Pontecorvo,False,,,,,,,,,,bridge,2
+Q46120,ウィリアム・ファウラー,William A. Fowler,True,1983.0,123.0,male,1911.0,,"Pittsburgh, PA",USA,40.440136,-80.008661,laureate,
+Q4647633,,A. Carl Helmholz,False,,,,,,,,,,bridge,2
+Q468371,アンドレ＝ルイ・ドビエルヌ,André-Louis Debierne,False,,,,,,,,,,bridge,2
+Q47285,ジョゼフ・ジョン・トムソン,J.J. Thomson,True,1906.0,10.0,male,1856.0,,Cheetham Hill,United Kingdom,53.502515,-2.235535,laureate,
+Q47426,ミルトン・フリードマン,Milton Friedman,True,1976.0,688.0,male,1912.0,,"Brooklyn, NY",USA,40.676379,-73.949819,laureate,
+Q47480,ポール・ディラック,Paul A.M. Dirac,True,1933.0,40.0,male,1902.0,,Bristol,United Kingdom,51.455112,-2.584545,laureate,
+Q4790366,アリー・ウォーシェル,Arieh Warshel,True,2013.0,891.0,male,1940.0,,Kibbutz Sde-Nahum,Israel,32.529995,35.479515,laureate,
+Q48815356,,Hoyt Bleakley,False,,,,,,,,,,bridge,2
+Q4893684,バーナード・T・フェルド,Bernard T. Feld,False,,,,,,,,,,bridge,2
+Q48956,ヘルマン・シュタウディンガー,Hermann Staudinger,True,1953.0,216.0,male,1881.0,,Worms,Germany,49.631944,8.365278,laureate,
+Q48973,グレン・シーボーグ,Glenn T. Seaborg,True,1951.0,213.0,male,1912.0,,"Ishpeming, MI",USA,46.488611,-87.6675,laureate,
+Q48983,ライナス・ポーリング,Linus Pauling,True,1954.0,217.0,male,1901.0,,"Portland, OR",USA,45.516667,-122.666667,laureate,
+Q48986,シリル・ヒンシェルウッド,Sir Cyril Hinshelwood,True,1956.0,219.0,male,1897.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q48990,ニコライ・セミョーノフ,Nikolay Semenov,True,1956.0,220.0,male,1896.0,,Saratov,Russia,51.533333,46.0,laureate,
+Q49347,メルヴィン・カルヴィン,Melvin Calvin,True,1961.0,225.0,male,1911.0,,"St. Paul, MN",USA,44.944167,-93.093611,laureate,
+Q49351,ロバート・ロビンソン,Sir Robert Robinson,True,1947.0,207.0,male,1886.0,,"Rufford, near Chesterfield",United Kingdom,,,laureate,
+Q504021,ゲイリー・ラヴカン,Gary Ruvkun,True,2024.0,1036.0,male,1952.0,,"Berkeley, CA",USA,37.87179,-122.274715,laureate,
+Q509262,ポール・ローマー,Paul M. Romer,True,2018.0,969.0,male,1955.0,,"Denver, CO",USA,39.739235,-104.984863,laureate,
+Q511581,エドガー・ブライト・ウィルソン,Edgar Bright Wilson,False,,,,,,,,,,bridge,2
+Q513559,リチャード・ムラー,Richard A. Muller,False,,,,,,,,,,bridge,2
+Q531857,ステファン・ロス,Stephen Ross,False,,,,,,,,,,bridge,2
+Q5327,アドルフ・ブーテナント,Adolf Butenandt,True,1939.0,199.0,male,1903.0,,Bremerhaven-Lehe,Germany,53.55,8.583333,laureate,
+Q5341373,エドバルド・モーセル,Edvard I. Moser,True,2014.0,905.0,male,1962.0,,Ålesund,Norway,62.471239,6.154239,laureate,
+Q535384,アルフレッド・ヘンリー・スターティヴァント,Alfred Sturtevant,False,,,,,,,,,,bridge,2
+Q53742998,,Catherine Barrera,False,,,,,,,,,,bridge,2
+Q5402307,,Eswar Prasad,False,,,,,,,,,,bridge,2
+Q54086433,,Abram Bader,False,,,,,,,,,,bridge,2
+Q544338,ラルフ・フォウラー,Ralph H. Fowler,False,,,,,,,,,,bridge,6
+Q547674,ジョージ・ツワイク,George Zweig,False,,,,,,,,,,bridge,2
+Q54945,ハンス・アルヴェーン,Hannes Alfvén,True,1970.0,91.0,male,1908.0,,Norrköping,Sweden,58.588471,16.197026,laureate,
+Q5539014,,George Ernest Gibson,False,,,,,,,,,,bridge,2
+Q55412227,,Richard John Eden,False,,,,,,,,,,bridge,2
+Q555849,ジョン・クラーク,John Clarke,True,2025.0,1050.0,male,1942.0,,Cambridge,United Kingdom,52.194605,0.135092,laureate,
+Q556521,ポル・アントラス,Pol Antràs,False,,,,,,,,,,bridge,2
+Q556543,ジェラール・ムル,Gérard Mourou,True,2018.0,961.0,male,1944.0,,Albertville,France,45.675833,6.3925,laureate,
+Q56068,ジェニファー・ダウドナ,Jennifer A. Doudna,True,2020.0,992.0,female,1964.0,,"Washington, D.C.",USA,38.899065,-77.036523,laureate,
+Q561752,ユーリ・ハリトン,Yulii Khariton,False,,,,,,,,,,bridge,3
+Q562481,ウィリアム・ノードハウス,William D. Nordhaus,True,2018.0,968.0,male,1941.0,,"Albuquerque, NM",USA,35.084491,-106.651137,laureate,
+Q5659887,ハロルド・アルバート・ウィルソン,Harold A. Wilson,False,,,,,,,,,,bridge,2
+Q56613340,,Karl Freed,False,,,,,,,,,,bridge,2
+Q56648725,,Carl A. Winkler,False,,,,,,,,,,bridge,2
+Q567758,サム・トリーマン,Sam Treiman,False,,,,,,,,,,bridge,2
+Q56855591,ドナ・ストリックランド,Donna Strickland,True,2018.0,962.0,female,1959.0,,Guelph,Canada,43.546051,-80.249329,laureate,
+Q56872951,,Richard Bersohn,False,,,,,,,,,,bridge,2
+Q57063,フィリップ・レーナルト,Philipp Lenard,True,1905.0,9.0,male,1862.0,,Bratislava,Slovakia,48.144722,17.112778,laureate,
+Q57065,オットー・ハーン,Otto Hahn,True,1944.0,202.0,male,1879.0,,Frankfurt-on-the-Main,Germany,50.107886,8.691488,laureate,
+Q57066,ジェイムス・フランク,James Franck,True,1925.0,30.0,male,1882.0,,Hamburg,Germany,53.548276,9.987422,laureate,
+Q57067,マックス・フォン・ラウエ,Max von Laue,True,1914.0,19.0,male,1879.0,,Pfaffendorf,Germany,,,laureate,
+Q57068,ヴィルヘルム・ヴィーン,Wilhelm Wien,True,1911.0,16.0,male,1864.0,,Parusnoye,Russia,,,laureate,
+Q57070,グスタフ・ヘルツ,Gustav Hertz,True,1925.0,31.0,male,1887.0,,Hamburg,Germany,53.548276,9.987422,laureate,
+Q57075,フリッツ・ハーバー,Fritz Haber,True,1918.0,177.0,male,1868.0,,Wroclaw,Poland,51.11,17.0325,laureate,
+Q57077,フェルディナント・ブラウン,Ferdinand Braun,True,1909.0,14.0,male,1850.0,,Fulda,Germany,50.55589,9.68009,laureate,
+Q57078,アドルフ・フォン・バイヤー,Adolf von Baeyer,True,1905.0,164.0,male,1835.0,,Berlin,Germany,52.522265,13.406852,laureate,
+Q57089,パウル・エールリヒ,Paul Ehrlich,True,1908.0,302.0,male,1854.0,,Strzelin,Poland,50.783333,17.066667,laureate,
+Q57100,マリア・ゲッパート＝メイヤー,Maria Goeppert Mayer,True,1963.0,79.0,female,1906.0,,Katowice,Poland,50.25,19.0,laureate,
+Q57125,ヴァルター・ネルンスト,Walther Nernst,True,1920.0,178.0,male,1864.0,,Wąbrzeźno,Poland,53.283333,18.95,laureate,
+Q57127,オットー・ヴァラッハ,Otto Wallach,True,1910.0,169.0,male,1847.0,,Kaliningrad,Russia,54.716667,20.5,laureate,
+Q57132,オットー・マイヤーホフ,Otto Meyerhof,True,1922.0,312.0,male,1884.0,,Hanover,Germany,52.374444,9.738611,laureate,
+Q571640,フレデリック・ドナン,Frederick G. Donnan,False,,,,,,,,,,bridge,2
+Q57227,ヴォルフガング・パウル,Wolfgang Paul,True,1989.0,137.0,male,1913.0,,Lorenzkirch,Germany,,,laureate,
+Q57475,クラウス・フックス,Klaus Fuchs,False,,,,,,,,,,bridge,2
+Q57777129,,Zaki Wahhaj,False,,,,,,,,,,bridge,2
+Q58054,エルンスト・ボリス・チェーン,Ernst B. Chain,True,1945.0,340.0,male,1906.0,,Berlin,Germany,52.522265,13.406852,laureate,
+Q58978,マックス・ボルン,Max Born,True,1954.0,61.0,male,1882.0,,Wroclaw,Poland,51.11,17.0325,laureate,
+Q60024,ヘルマン・フォン・ヘルムホルツ,Hermann von Helmholtz,False,,,,,,,,,,bridge,3
+Q60108,ギュンター・ブローベル,Günter Blobel,True,1999.0,461.0,male,1936.0,,Niegoslawice,Poland,51.588056,15.713056,laureate,
+Q60554,アウグスト・クント,August Kundt,False,,,,,,,,,,bridge,2
+Q61045,デービッド・ワインランド,David J. Wineland,True,2012.0,877.0,male,1944.0,,"Milwaukee, WI",USA,43.05,-87.95,laureate,
+Q6104536,ジョン・アシュワース・ラトクリフ,J. A. Ratcliffe,False,,,,,,,,,,bridge,2
+Q611352,モーリス・ゴールドハバー,Maurice Goldhaber,False,,,,,,,,,,bridge,2
+Q61735,ルドルフ・パイエルス,Rudolf Peierls,False,,,,,,,,,,bridge,2
+Q61984605,,Ilya Segal,False,,,,,,,,,,bridge,2
+Q6240299,,Oskar Widman,False,,,,,,,,,,bridge,2
+Q62463,,Georg Hermann Quincke,False,,,,,,,,,,bridge,2
+Q6261040,,"John Torrence Tate, Sr.",False,,,,,,,,,,bridge,2
+Q6261647,,John V. Breakwell,False,,,,,,,,,,bridge,2
+Q62891,ヘイケ・カメルリング・オネス,Heike Kamerlingh Onnes,True,1913.0,18.0,male,1853.0,,Groningen,the Netherlands,53.218593,6.566722,laureate,
+Q62897,ジョン・コッククロフト,John Cockcroft,True,1951.0,56.0,male,1897.0,,Todmorden,United Kingdom,53.713056,-2.096111,laureate,
+Q64188,ロイ・グラウバー,Roy J. Glauber,True,2005.0,791.0,male,1925.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q65061,,Alfred Einhorn,False,,,,,,,,,,bridge,2
+Q6524932,,Leon van Speybroeck,False,,,,,,,,,,bridge,2
+Q653517,ドーンブッシュ,Rudi Dornbusch,False,,,,,,,,,,bridge,3
+Q65989,ヴォルフガング・パウリ,Wolfgang Pauli,True,1945.0,50.0,male,1900.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q67198284,,Gerrit Hondius Boldingh,False,,,,,,,,,,bridge,2
+Q6733,エドワード・テラー,Edward Teller,False,,,,,,,,,,bridge,3
+Q67941552,,Arun Chandrasekhar,False,,,,,,,,,,bridge,2
+Q6796222,マイブリット・モーセル,May-Britt Moser,True,2014.0,904.0,female,1963.0,,Fosnavåg,Norway,62.341667,5.633889,laureate,
+Q68118,エール・サザランド,"Earl W. Sutherland, Jr.",True,1971.0,397.0,male,1915.0,,"Burlingame, KS",USA,38.750833,-95.835833,laureate,
+Q6832227,マイケル・レヴィット,Michael Levitt,True,2013.0,890.0,male,1947.0,,Pretoria,South Africa,-25.746389,28.188056,laureate,
+Q685144,エドウィン・C・ケンブル,Edwin C. Kemble,False,,,,,,,,,,bridge,2
+Q7046928,,Shneior Lifson,False,,,,,,,,,,bridge,2
+Q70500,カール・フォン・アウヴェルス,Karl von Auwers,False,,,,,,,,,,bridge,2
+Q70532,ハンス・デーメルト,Hans G. Dehmelt,True,1989.0,136.0,male,1922.0,,Görlitz,Germany,51.152503,14.968883,laureate,
+Q70554,エミール・フィッシャー,Emil Fischer,True,1902.0,161.0,male,1852.0,,Euskirchen,Germany,50.661278,6.787256,laureate,
+Q7085,ニールス・ボーア,Niels Bohr,True,1922.0,27.0,male,1885.0,,Copenhagen,Denmark,55.678127,12.572532,laureate,
+Q71013,テオドール・ヘンシュ,Theodor W. Hänsch,True,2005.0,793.0,male,1941.0,,Heidelberg,Germany,49.39922,8.680522,laureate,
+Q71016,ハーバート・クレーマー,Herbert Kroemer,True,2000.0,727.0,male,1928.0,,Weimar,Germany,50.981111,11.329444,laureate,
+Q71023,アルフレッド・カストレル,Alfred Kastler,True,1966.0,87.0,male,1902.0,,Guebwiller,France,47.9075,7.210278,laureate,
+Q71031,ローベルト・ブンゼン,Robert Bunsen,False,,,,,,,,,,bridge,3
+Q710597,アーサー・B・マクドナルド,Arthur B. McDonald,True,2015.0,920.0,male,1943.0,,"Sydney, Nova Scotia",Canada,46.138927,-60.193233,laureate,
+Q711519,ジョン・クラーク・スレイター,John C. Slater,False,,,,,,,,,,bridge,2
+Q718581,ダロン・アセモグル,Daron Acemoglu,True,2024.0,1044.0,male,1967.0,,Istanbul,Turkey,41.009197,28.966219,laureate,
+Q7186,マリ・キュリー,Marie Curie,True,1903.0,6.0,female,1867.0,,Warsaw,Poland,52.230046,21.011995,laureate,
+Q72194,ヘンリー・ハレット・デール,Sir Henry Dale,True,1936.0,330.0,male,1875.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q723414,ディーン・カーラン,Dean Karlan,False,,,,,,,,,,bridge,2
+Q726394,デイヴィッド・J・サウレス,David J. Thouless,True,2016.0,928.0,male,1934.0,,Bearsden,United Kingdom,55.919238,-4.333202,laureate,
+Q726724,ジョン・ポーキングホーン,John Polkinghorne,False,,,,,,,,,,bridge,2
+Q726864,エドワード・ラウス,Edward Routh,False,,,,,,,,,,bridge,2
+Q7325020,リチャード・サイアート,Richard Cyert,False,,,,,,,,,,bridge,2
+Q7367176,,Edmond Bauer,False,,,,,,,,,,bridge,2
+Q740638,ランディ・シェクマン,Randy W. Schekman,True,2013.0,885.0,male,1948.0,,"St. Paul, MN",USA,44.944167,-93.093611,laureate,
+Q7487,ドロシー・ホジキン,Dorothy Crowfoot Hodgkin,True,1964.0,230.0,female,1910.0,,Cairo,Egypt,30.044388,31.235725,laureate,
+Q7502333,,Shoshana Grossbard,False,,,,,,,,,,bridge,2
+Q7504,イレーヌ・ジョリオ＝キュリー,Irène Joliot-Curie,True,1935.0,194.0,female,1897.0,,Paris,France,48.860093,2.355954,laureate,
+Q7599906,,Stanley Reiter,False,,,,,,,,,,bridge,2
+Q76425,エミール・アドルフ・フォン・ベーリング,Emil von Behring,True,1901.0,293.0,male,1854.0,,Lawice,Poland,53.58266,19.656639,laureate,
+Q76464,オットー・ワールブルク,Otto Warburg,True,1931.0,322.0,male,1883.0,,Freiburg im Breisgau,Germany,47.995,7.85,laureate,
+Q76474,ヴァルター・ボーテ,Walther Bothe,True,1954.0,62.0,male,1891.0,,Oranienburg,Germany,52.752674,13.239452,laureate,
+Q76595,クルト・アルダー,Kurt Alder,True,1950.0,211.0,male,1902.0,,Chorzów,Poland,50.3,18.95,laureate,
+Q76600,マンフレート・アイゲン,Manfred Eigen,True,1967.0,233.0,male,1927.0,,Bochum,Germany,51.483333,7.216667,laureate,
+Q76602,ゲルハルト・ヘルツベルク,Gerhard Herzberg,True,1971.0,240.0,male,1904.0,,Hamburg,Germany,53.548276,9.987422,laureate,
+Q76604,ハンス・フィッシャー,Hans Fischer,True,1930.0,188.0,male,1881.0,,Hoechst,Germany,50.098889,8.546667,laureate,
+Q76610,ハインリッヒ・ヴィーラント,Heinrich Wieland,True,1927.0,184.0,male,1877.0,,Pforzheim,Germany,48.895,8.705,laureate,
+Q76612,ヨハン・ダイゼンホーファー,Johann Deisenhofer,True,1988.0,270.0,male,1943.0,,Zusamaltheim,Germany,48.529961,10.63702,laureate,
+Q76613,ハンス・フォン・オイラー＝ケルピン,Hans von Euler-Chelpin,True,1929.0,187.0,male,1873.0,,Augsburg,Germany,48.370459,10.898174,laureate,
+Q76614,フリードリッヒ・ベルギウス,Friedrich Bergius,True,1931.0,190.0,male,1884.0,,"Goldschmieden, near Breslau",Poland,,,laureate,
+Q76616,オットー・ディールス,Otto Diels,True,1950.0,210.0,male,1876.0,,Hamburg,Germany,53.548276,9.987422,laureate,
+Q76623,ロベルト・フーバー,Robert Huber,True,1988.0,271.0,male,1937.0,,Munich,Germany,48.134703,11.581995,laureate,
+Q76624,カール・ツィーグラー,Karl Ziegler,True,1963.0,228.0,male,1898.0,,Helsa,Germany,51.226667,9.671667,laureate,
+Q76687,ヨハネス・ベドノルツ,J. Georg Bednorz,True,1987.0,130.0,male,1950.0,,Neuenkirchen,Germany,52.24324,7.370654,laureate,
+Q76771,リヒャルト・アベッグ,Richard Abegg,False,,,,,,,,,,bridge,2
+Q76784,アウグスト・ケクレ,August Kekulé,False,,,,,,,,,,bridge,3
+Q76807,マックス・デルブリュック,Max Delbrück,True,1969.0,391.0,male,1906.0,,Berlin,Germany,52.522265,13.406852,laureate,
+Q76970,パーヴェル・チェレンコフ,Pavel A. Cherenkov,True,1958.0,70.0,male,1904.0,,Novaya Chigla,Russia,51.223332,40.478054,laureate,
+Q77072,リヒャルト・ヴィルシュテッター,Richard Willstätter,True,1915.0,176.0,male,1872.0,,Karlsruhe,Germany,49.016667,8.4,laureate,
+Q77078,アルノルト・ゾンマーフェルト,Arnold Sommerfeld,False,,,,,,,,,,bridge,5
+Q77142,アドルフ・ヴィンダウス,Adolf Windaus,True,1928.0,185.0,male,1876.0,,Berlin,Germany,52.522265,13.406852,laureate,
+Q77160,ジョルジュ・J・F・ケーラー,Georges J.F. Köhler,True,1984.0,430.0,male,1946.0,,Munich,Germany,48.134703,11.581995,laureate,
+Q77171,ゲオルク・ウィッティヒ,Georg Wittig,True,1979.0,253.0,male,1897.0,,Berlin,Germany,52.522265,13.406852,laureate,
+Q77173,オットー・レーヴィ,Otto Loewi,True,1936.0,331.0,male,1873.0,,Frankfurt-on-the-Main,Germany,50.107886,8.691488,laureate,
+Q77360,アウグスト・フォン・ワッセルマン,August von Wassermann,False,,,,,,,,,,bridge,2
+Q777234,アルバート・タッカー,Albert W. Tucker,False,,,,,,,,,,bridge,2
+Q7792986,,Thomas Palley,False,,,,,,,,,,bridge,2
+Q782922,ダニエル・クレイトマン,Daniel J. Kleitman,False,,,,,,,,,,bridge,2
+Q78477,ヨーゼフ・シュンペーター,Joseph Schumpeter,False,,,,,,,,,,bridge,2
+Q78480,マックス・ペルーツ,Max F. Perutz,True,1962.0,226.0,male,1914.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q78482,フリッツ・プレーグル,Fritz Pregl,True,1923.0,181.0,male,1869.0,,Ljubljana,Slovenia,46.051389,14.506111,laureate,
+Q78483,リヒャルト・クーン,Richard Kuhn,True,1938.0,198.0,male,1900.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q78501,カール・コリ,Carl Cori,True,1947.0,343.0,male,1896.0,,Prague,Czech Republic,50.07507,14.42989,laureate,
+Q78510,ウォルター・コーン,Walter Kohn,True,1998.0,290.0,male,1923.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q79000,ピーター・ゼーマン,Pieter Zeeman,True,1902.0,3.0,male,1865.0,,Zonnemaire,the Netherlands,51.713056,3.951111,laureate,
+Q7900534,,Uri Possen,False,,,,,,,,,,bridge,2
+Q8014144,,William L. Burke,False,,,,,,,,,,bridge,2
+Q80884,ジェームズ・チャドウィック,James Chadwick,True,1935.0,41.0,male,1891.0,,Manchester,United Kingdom,53.478756,-2.245094,laureate,
+Q80905,ドナルド・グレーザー,Donald A. Glaser,True,1960.0,74.0,male,1926.0,,"Cleveland, OH",USA,41.496386,-81.710675,laureate,
+Q80907,ブライアン・コビルカ,Brian Kobilka,True,2012.0,879.0,male,1955.0,,"Little Falls, MN",USA,45.976357,-94.362503,laureate,
+Q80910,ロバート・レフコウィッツ,Robert J. Lefkowitz,True,2012.0,878.0,male,1943.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q80956,スヴァンテ・アレニウス,Svante Arrhenius,True,1903.0,162.0,male,1859.0,,Vik,Sweden,,,laureate,
+Q82563,レオン・クーパー,Leon N. Cooper,True,1972.0,95.0,male,1930.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q83297,ジョン・ウィリアム・ストラット,Lord Rayleigh,True,1904.0,8.0,male,1842.0,,"Langford Grove, Maldon, Essex",United Kingdom,,,laureate,
+Q83331,ルイ・ド・ブロイ,Louis de Broglie,True,1929.0,36.0,male,1892.0,,Dieppe,France,49.925,1.075,laureate,
+Q83333,ジェームズ・ワトソン,James Watson,True,1962.0,373.0,male,1928.0,,"Chicago, IL",USA,41.876228,-87.638416,laureate,
+Q83501,ウラジミール・プレローグ,Vladimir Prelog,True,1975.0,248.0,male,1906.0,,Sarajevo,Bosnia and Herzegovina,43.856076,18.411485,laureate,
+Q83552,アレクサンドル・プロホロフ,Aleksandr M. Prokhorov,True,1964.0,83.0,male,1916.0,,Atherton,Australia,-17.265556,145.474167,laureate,
+Q83557,ニコライ・バソフ,Nicolay G. Basov,True,1964.0,82.0,male,1922.0,,Usman,Russia,52.05,39.733333,laureate,
+Q83598,ハーマン・J・マラー,Hermann J. Muller,True,1946.0,342.0,male,1890.0,,"New York, NY",USA,40.715758,-74.0113,laureate,
+Q84227,ポール・エーレンフェスト,Paul Ehrenfest,False,,,,,,,,,,bridge,2
+Q85556,,Richard Becker,False,,,,,,,,,,bridge,2
+Q8753,エンリコ・フェルミ,Enrico Fermi,True,1938.0,46.0,male,1901.0,,Rome,Italy,41.902288,12.506464,laureate,
+Q87724229,,Albert C Fahrenbach,False,,,,,,,,,,bridge,2
+Q88008569,ジョシュア・M・カプラン,Joshua M Kaplan,False,,,,,,,,,,bridge,3
+Q88231,アーノルト・オイケン,Arnold Eucken,False,,,,,,,,,,bridge,2
+Q89028,ジークフリート・フリューゲ,Siegfried Flügge,False,,,,,,,,,,bridge,2
+Q89620738,ジョン・M・ジャンパー,John Jumper,True,2024.0,1041.0,male,1985.0,,"Little Rock, AR",USA,34.744444,-92.288056,laureate,
+Q899772,ロングエット・ヒギンズ,H. Christopher Longuet-Higgins,False,,,,,,,,,,bridge,2
+Q9021,マックス・プランク,Max Planck,True,1918.0,23.0,male,1858.0,,Kiel,Germany,54.323168,10.121556,laureate,
+Q903471,マーティン・カープラス,Martin Karplus,True,2013.0,889.0,male,1930.0,,Vienna,Austria,48.207646,16.372793,laureate,
+Q907107,,Wilder Dwight Bancroft,False,,,,,,,,,,bridge,2
+Q909297,,Otto Folin,False,,,,,,,,,,bridge,2
+Q91169,ハインツ・マイアー＝ライブニッツ,Heinz Maier-Leibnitz,False,,,,,,,,,,bridge,2
+Q9123,アーネスト・ラザフォード,Ernest Rutherford,True,1908.0,167.0,male,1871.0,,Nelson,New Zealand,-41.298971,173.243545,laureate,
+Q912921,ブライアン・ピパード,Brian Pippard,False,,,,,,,,,,bridge,2
+Q91541,ヤコブ・マルシャック,Jacob Marschak,False,,,,,,,,,,bridge,2
+Q921499,ヨシュア・アングリスト,Joshua D. Angrist,True,2021.0,1008.0,male,1960.0,,"Columbus, OH",USA,39.962222,-83.000556,laureate,
+Q92527590,,Philippe Renaud,False,,,,,,,,,,bridge,2
+Q9286544,ピーター・レーケ,Pieter Rijke,False,,,,,,,,,,bridge,2
+Q92894,ジェフリー・ヒントン,Geoffrey Hinton,True,2024.0,1038.0,male,1947.0,,London,United Kingdom,51.510235,-0.120852,laureate,
+Q937,アルベルト・アインシュタイン,Albert Einstein,True,1921.0,26.0,male,1879.0,,Ulm,Germany,48.401072,9.987585,laureate,
+Q949,ジョン・バーディーン,John Bardeen,True,1956.0,66.0,male,1908.0,,"Madison, WI",USA,43.071835,-89.386688,laureate,
+Q95361,カール・フロイデンベルク,Karl Johann Freudenberg,False,,,,,,,,,,bridge,2
+Q961809,ロバート・キルシュナー,Robert Kirshner,False,,,,,,,,,,bridge,2
+Q96475083,,Fwu-Ranq Chang,False,,,,,,,,,,bridge,2
+Q97134,,Oskar Piloty,False,,,,,,,,,,bridge,2
+Q97326,ハンス・コプファーマン,Hans Kopfermann,False,,,,,,,,,,bridge,3
+Q983858,ヴィクター・アンブロス,Victor Ambros,True,2024.0,1035.0,male,1953.0,,"Hanover, NH",USA,43.702222,-72.289444,laureate,
+Q984535,フランシス・ペラン,Francis Perrin,False,,,,,,,,,,bridge,2
