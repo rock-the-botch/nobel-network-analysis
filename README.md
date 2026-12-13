@@ -2,7 +2,7 @@
 
 ノーベル賞（物理学・化学・生理学・医学・経済学）の受賞者415人を、師弟関係でつないだネットワークとして分析しました。また、受賞したときの所属機関を地図に置き、科学の中心がどう移ったかを可視化しました。
 
-**▶ 図を見る：https://rock-the-bocchi.github.io/nobel-network-analysis/**
+**▶ 図を見る：https://rock-the-botch.github.io/nobel-network-analysis/**
 
 ![師弟系譜の相関図](docs/images/network.png)
 
