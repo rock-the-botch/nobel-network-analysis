@@ -58,7 +58,7 @@
         continue;
       }
       if (!city.marker) {
-        city.marker = L.circleMarker([city.points[0].lat, city.points[0].lon], { color: cssVar("--surface"), weight: 1.5 })
+        city.marker = L.circleMarker([city.points[0].lat, city.points[0].lon], { color: cssVar("--node-rim"), weight: 0.8 })
           .bindTooltip(() => cityTooltip(city))
           .addTo(markers);
       }

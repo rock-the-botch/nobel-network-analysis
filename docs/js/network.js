@@ -84,7 +84,7 @@
   const yAxis = d3.axisLeft(y).tickFormat(d3.format("d")).tickSize(-8);
   axisLayer.call(yAxis);
 
-  const linkSel = zoomLayer.append("g").selectAll("line").data(links).join("line")
+  const linkSel = zoomLayer.append("g").attr("class", "links").selectAll("line").data(links).join("line")
     .attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y)
     .attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y)
     .attr("stroke-dasharray", (l) => (l.kind === "doctoral" ? null : "3 3"));
@@ -92,7 +92,7 @@
   const nodeSel = zoomLayer.append("g").selectAll("circle").data(data.nodes).join("circle")
     .attr("class", "node")
     .attr("cx", (n) => n.x).attr("cy", (n) => n.y).attr("r", radius)
-    .attr("stroke", "var(--surface)").attr("stroke-width", 1)
+    .attr("stroke", "var(--node-rim)").attr("stroke-width", 0.6)
     .attr("tabindex", 0)
     .attr("aria-label", (n) => n.name)
     .on("mouseenter", (event, n) => tooltip.show(tooltipHtml(n), event))
@@ -108,12 +108,14 @@
 
   const zoom = d3.zoom().scaleExtent([0.6, 8]).on("zoom", (event) => {
     zoomLayer.attr("transform", event.transform);
+    // 拡大しても人名の縁取りが太くならないよう、倍率で割って画面上の太さを一定にする
+    labelSel.style("stroke-width", `${1.5 / event.transform.k}px`);
     axisLayer.call(yAxis.scale(event.transform.rescaleY(y)));
   });
   svg.call(zoom);
 
   // ---- 状態と更新 ----
-  const state = { highlight: null, story: null, field: "" };
+  const state = { highlight: null, story: null, selected: null, field: "" };
 
   function matchesField(n) {
     if (!state.field) return true;
@@ -128,15 +130,18 @@
     nodeSel
       .classed("is-highlight", isHighlighted)
       .classed("is-laureate", (n) => n.role === "laureate")
+      .classed("is-selected", (n) => n.id === state.selected)
       .attr("fill", (n) => (isHighlighted(n) ? "var(--highlight)" : n.role === "laureate" ? "var(--laureate)" : "var(--bridge)"))
       .attr("fill-opacity", (n) => (isHighlighted(n) ? 0.95 : 0.8))
       .attr("opacity", (n) => (visible(n) ? 1 : 0.08));
     const linkHighlighted = (l) => isHighlighted(l.source) && isHighlighted(l.target);
     linkSel
       .attr("stroke", (l) => (linkHighlighted(l) ? "var(--highlight)" : "var(--link)"))
-      .attr("stroke-width", (l) => (linkHighlighted(l) ? 1.6 : 0.8))
+      .attr("stroke-width", (l) => (linkHighlighted(l) ? 1.1 : 0.6))
       .attr("opacity", (l) => (!(visible(l.source) && visible(l.target)) ? 0.04 : linkHighlighted(l) ? 0.85 : 1));
     // 名前は、選択中の系譜の人物か、受賞者の弟子が5人以上いる先生だけに出す
+    // 選んだ人物の点は、ほかの点に隠れないよう一番手前に出す
+    nodeSel.filter((n) => n.id === state.selected).raise();
     labelSel.attr("display", (n) => {
       if (!visible(n)) return "none";
       if (hl) return hl.size <= 40 ? null : "none";
@@ -177,6 +182,7 @@
   function selectPerson(id) {
     const n = byId.get(id);
     state.story = null;
+    state.selected = id;
     state.highlight = lineage(id);
     update();
     zoomTo(new Set([id, ...n.teachers, ...n.students]));
@@ -186,6 +192,7 @@
   function selectStory(key) {
     if (state.story === key) return reset();
     state.story = key;
+    state.selected = null;
     state.highlight = new Set(STORIES[key].ids());
     update();
     zoomTo(state.highlight);
@@ -194,6 +201,7 @@
 
   function reset() {
     state.story = null;
+    state.selected = null;
     state.highlight = null;
     update();
     svg.transition().duration(600).call(zoom.transform, d3.zoomIdentity);

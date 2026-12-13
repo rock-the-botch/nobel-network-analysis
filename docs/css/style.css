@@ -13,6 +13,7 @@
   --bridge: #5c6370;
   --highlight: #dc8266;
   --link: rgba(170, 185, 210, 0.16);
+  --node-rim: rgba(255, 255, 255, 0.3);
   --series-1: #5b9cf2;
   --series-2: #dc8266;
   --series-3: #2fb5a0;
@@ -76,11 +77,15 @@ input[type="search"] {
 .network-layout { display: grid; grid-template-columns: 1fr 280px; gap: 12px; }
 @media (max-width: 860px) { .network-layout { grid-template-columns: 1fr; } }
 #network svg { display: block; width: 100%; height: auto; cursor: grab; }
-#network .node { cursor: pointer; transition: opacity 0.3s, fill 0.3s; }
+#network .node { cursor: pointer; vector-effect: non-scaling-stroke; transition: opacity 0.3s, fill 0.3s; }
 #network .node.is-highlight { filter: drop-shadow(0 0 5px rgba(220, 130, 102, 0.75)); }
 #network .node.is-laureate:not(.is-highlight) { filter: drop-shadow(0 0 3px rgba(91, 156, 242, 0.35)); }
-#network line { transition: opacity 0.3s, stroke 0.3s; }
-#network .label { font-size: 14px; fill: var(--text-primary); paint-order: stroke; stroke: var(--surface); stroke-width: 3px; pointer-events: none; }
+#network .links line { transition: opacity 0.3s, stroke 0.3s; vector-effect: non-scaling-stroke; stroke-linecap: round; }
+#network .node.is-selected { animation: pulse 1.8s ease-in-out infinite; }
+/* クリックで出るブラウザ標準の太い四角い枠は消し、キーボード操作のときだけ細い白い縁で示す */
+#network .node:focus, #map path.leaflet-interactive:focus { outline: none; }
+#network .node:focus-visible, #map path.leaflet-interactive:focus-visible { stroke: rgba(255, 255, 255, 0.9); stroke-width: 1.5px; }
+#network .label { font-size: 14px; fill: var(--text-primary); paint-order: stroke; stroke: rgba(20, 23, 31, 0.85); stroke-width: 1.5px; stroke-linejoin: round; pointer-events: none; }
 #network .axis text { fill: var(--text-secondary); font-size: 13px; }
 #network .axis line, #network .axis path { stroke: var(--grid); }
 .panel { padding: 16px; font-size: 14px; max-height: 760px; overflow-y: auto; }
@@ -109,9 +114,9 @@ input[type="search"] {
 #map .leaflet-bar a { background: var(--surface-raised); color: var(--text-primary); border-color: var(--border); }
 #map .leaflet-control-attribution { background: rgba(11, 13, 18, 0.7); color: var(--text-secondary); }
 #map .leaflet-control-attribution a { color: var(--text-secondary); }
-#map .is-current { animation: map-pulse 1.8s ease-in-out infinite; filter: drop-shadow(0 0 5px rgba(220, 130, 102, 0.75)); }
-@keyframes map-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
-@media (prefers-reduced-motion: reduce) { #map .is-current { animation: none; } }
+#map .is-current { animation: pulse 1.8s ease-in-out infinite; filter: drop-shadow(0 0 5px rgba(220, 130, 102, 0.75)); }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.45; } }
+@media (prefers-reduced-motion: reduce) { #map .is-current, #network .node.is-selected { animation: none; } }
 .leaflet-tooltip {background: var(--surface-raised); color: var(--text-primary); border: 1px solid var(--border); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.5); }
 .leaflet-tooltip-left::before { border-left-color: var(--surface-raised); }
 .leaflet-tooltip-right::before { border-right-color: var(--surface-raised); }
